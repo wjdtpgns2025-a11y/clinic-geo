@@ -16,10 +16,14 @@
 |---|---|
 | `index.html` | 랜딩 페이지 (의료법 제56·57조 기준 안내, FAQ, 2단계 무료 진단 요청 폼) |
 | `styles.css` | 랜딩 스타일 |
+| `legal.css` | 개인정보처리방침·이용약관 문서 레이아웃 (styles.css 토큰 재사용) |
+| `privacy.html` | 개인정보처리방침 (정적 사이트 처리 실태 반영, 시행일 2026-12-23) |
+| `terms.html` | 서비스 이용약관 및 면책·의료법 안내 (시행일 2026-12-23) |
 | `app.js` | 탭·아코디언·2단계 폼·스티키 CTA 등 상호작용 |
 | `sample-report/` | 가상의 병원(강남 OO피부과의원)을 대상으로 만든 **예시** 진단 리포트 |
 | `assets/fonts/` | Pretendard Variable 폰트 (SIL Open Font License) |
-| `favicon.svg` | 사이트 아이콘 |
+| `favicon.svg` | 사이트 아이콘 (의 십자 마크 + 스카이블루 도트, `prefers-color-scheme: dark` 대응) |
+| `logo-mark.svg` | 로고 마크 원본 SVG (`#17356B` 십자 + `#5B8DEE` 도트, 348×324). 헤더·푸터·법률 페이지·샘플 리포트에는 같은 모양을 인라인 SVG로 넣습니다. |
 
 ## 안내
 
