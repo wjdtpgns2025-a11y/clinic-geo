@@ -2,3 +2,6 @@
 .DS_Store
 node_modules/
 *.log
+
+# live verification screenshot
+live-hero.png
