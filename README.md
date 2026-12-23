@@ -22,7 +22,7 @@
 | `app.js` | 탭·아코디언·2단계 폼·스티키 CTA 등 상호작용 |
 | `sample-report/` | 가상의 병원(강남 OO피부과의원)을 대상으로 만든 **예시** 진단 리포트 |
 | `assets/fonts/` | Pretendard Variable 폰트 (SIL Open Font License) |
-| `favicon.svg` | 사이트 아이콘 (의 십자 마크 + 스카이블루 도트, `prefers-color-scheme: dark` 대응) |
+| `favicon.svg` | 사이트 아이콘 (의료 십자 마크 + 스카이블루 도트, `prefers-color-scheme: dark` 대응) |
 | `logo-mark.svg` | 로고 마크 원본 SVG (`#17356B` 십자 + `#5B8DEE` 도트, 348×324). 헤더·푸터·법률 페이지·샘플 리포트에는 같은 모양을 인라인 SVG로 넣습니다. |
 
 ## 안내
