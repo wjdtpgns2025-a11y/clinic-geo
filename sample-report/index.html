@@ -1,0 +1,444 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>[예시 샘플] AI 검색 노출 진단 리포트 — 강남 OO피부과의원 (가상 예시) | 클리닉GEO</title>
+  <meta name="description" content="클리닉GEO 병의원 AI 검색(GEO/AEO) 진단 리포트 예시 샘플. 가상의 병원을 대상으로 만든 예시 데이터이며 실제 병원의 점수가 아닙니다.">
+  <meta name="robots" content="noindex,follow">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="report.css">
+</head>
+<body>
+  <div class="sample-ribbon" role="note">
+    <strong>[예시 샘플 데이터]</strong> 이 리포트는 <b>가상의 병원(강남 OO피부과의원)</b>을 대상으로 만든 예시이며, 실제 병원의 점수·인용률·순위가 아닙니다.
+  </div>
+
+  <div class="toolbar" aria-label="리포트 도구">
+    <a class="tb-btn" href="../index.html">← 랜딩으로 돌아가기</a>
+    <button class="tb-btn primary" type="button" onclick="window.print()">인쇄 / PDF로 저장</button>
+  </div>
+
+  <main class="report">
+    <!-- ======================================================= PAGE 1 -->
+    <article class="page" id="page-1">
+      <header class="r-header">
+        <div class="r-header-top">
+          <div class="r-brand">
+            <span class="r-mark" aria-hidden="true">G</span>
+            <span>클리닉GEO <small>AI 검색 노출 진단 리포트</small></span>
+          </div>
+          <span class="r-sample-badge">예시 샘플 · 가상 병원</span>
+        </div>
+
+        <div class="r-title-row">
+          <div>
+            <div class="r-kicker">GEO / AEO READINESS DIAGNOSIS · SAMPLE</div>
+            <h1>AI 검색 노출 진단 리포트</h1>
+            <p class="r-clinic">강남 OO피부과의원 <span>(가상 예시)</span></p>
+          </div>
+          <dl class="r-meta">
+            <div><dt>홈페이지</dt><dd>www.oo-derma.example</dd></div>
+            <div><dt>진단일</dt><dd>2026. 12. 22.</dd></div>
+            <div><dt>진료과</dt><dd>피부과 (가상)</dd></div>
+            <div><dt>진단 범위</dt><dd>공개 신호 15항목 · 4개 플랫폼</dd></div>
+          </dl>
+        </div>
+      </header>
+
+      <section class="score-section">
+        <div class="score-overall">
+          <div class="donut" aria-label="종합 점수 58점, 100점 만점, C등급">
+            <svg viewBox="0 0 140 140" role="img" aria-hidden="true">
+              <circle cx="70" cy="70" r="54" fill="none" stroke="#e5e7eb" stroke-width="14"/>
+              <circle cx="70" cy="70" r="54" fill="none" stroke="#1e3a8a" stroke-width="14"
+                      stroke-linecap="butt" stroke-dasharray="196.8 339.3" transform="rotate(-90 70 70)"/>
+            </svg>
+            <div class="donut-center">
+              <span class="donut-score">58</span>
+              <span class="donut-max">/ 100</span>
+            </div>
+          </div>
+          <div class="score-copy">
+            <span class="grade grade-c">등급 C · 보완 필요</span>
+            <h2>종합 GEO/AEO 준비도 <b>58점</b></h2>
+            <p>
+              기술 기반은 절반 이상 갖춰져 있으나, <strong>AI 크롤러 정책·llms.txt·FAQPage 구조화 데이터</strong>가 비어 있어
+              AI가 병원 정보를 “인용할 근거”로 삼기 어려운 상태입니다. 기술 항목만 보완해도 30일 내 75점대 진입이 가능한 범위입니다.
+              <span class="muted">(예상치이며 노출·유입을 보장하지 않습니다)</span>
+            </p>
+          </div>
+        </div>
+
+        <div class="breakdown" role="list">
+          <div class="bd-item" role="listitem">
+            <div class="bd-top"><span>기술 · SEO 기반</span><b>25<span>/30</span></b></div>
+            <div class="bd-bar"><span style="width:83%"></span></div>
+            <small>HTTPS·타이틀·viewport 양호 / 메타 설명·OG 보완</small>
+          </div>
+          <div class="bd-item" role="listitem">
+            <div class="bd-top"><span>AI 크롤러 · 발견</span><b>8<span>/25</span></b></div>
+            <div class="bd-bar warn"><span style="width:32%"></span></div>
+            <small>llms.txt 없음 / ClaudeBot 차단 / sitemap 선언 누락</small>
+          </div>
+          <div class="bd-item" role="listitem">
+            <div class="bd-top"><span>구조화 데이터</span><b>13<span>/25</span></b></div>
+            <div class="bd-bar warn"><span style="width:52%"></span></div>
+            <small>MedicalClinic·LocalBusiness 있음 / Physician·FAQPage 없음</small>
+          </div>
+          <div class="bd-item" role="listitem">
+            <div class="bd-top"><span>콘텐츠 · 답변 준비</span><b>12<span>/20</span></b></div>
+            <div class="bd-bar"><span style="width:60%"></span></div>
+            <small>질문형 제목 1개 / FAQ 섹션 없음 / 이미지 alt 부족</small>
+          </div>
+        </div>
+      </section>
+
+      <div class="two-col">
+        <section class="box">
+          <div class="box-head">
+            <h3>플랫폼별 브랜드 언급률</h3>
+            <span class="sample-tag">예시 샘플 지표</span>
+          </div>
+          <p class="box-sub">동일 질의 20개 × 4개 플랫폼 · 월 2회 반복 측정을 가정한 <b>가상의 예시 값</b>입니다.</p>
+          <div class="platform-bars">
+            <div class="pb-row">
+              <span class="pb-label"><i class="dot chatgpt"></i>ChatGPT</span>
+              <div class="pb-track"><span class="pb-fill chatgpt" style="width:15%"></span></div>
+              <span class="pb-val">15%<small>3/20</small></span>
+            </div>
+            <div class="pb-row">
+              <span class="pb-label"><i class="dot perplexity"></i>Perplexity</span>
+              <div class="pb-track"><span class="pb-fill perplexity" style="width:10%"></span></div>
+              <span class="pb-val">10%<small>2/20</small></span>
+            </div>
+            <div class="pb-row">
+              <span class="pb-label"><i class="dot google"></i>Google AI Overview</span>
+              <div class="pb-track"><span class="pb-fill google" style="width:20%"></span></div>
+              <span class="pb-val">20%<small>4/20</small></span>
+            </div>
+            <div class="pb-row">
+              <span class="pb-label"><i class="dot naver"></i>네이버 AI 검색</span>
+              <div class="pb-track"><span class="pb-fill naver" style="width:5%"></span></div>
+              <span class="pb-val">5%<small>1/20</small></span>
+            </div>
+          </div>
+          <div class="box-foot">
+            평균 브랜드 언급률 <b>12.5%</b> · 20개 질의 중 자사가 답변에 등장한 횟수 기준 (예시)
+          </div>
+        </section>
+
+        <section class="box">
+          <div class="box-head">
+            <h3>AI 답변에 인용된 출처 유형</h3>
+            <span class="sample-tag">예시 샘플 지표</span>
+          </div>
+          <p class="box-sub">관찰된 인용 출처 18건을 유형별로 나눈 <b>가상의 예시 값</b>입니다.</p>
+          <ul class="source-types">
+            <li>
+              <span class="st-name">경쟁 병원 공식 홈페이지</span>
+              <div class="st-track"><span style="width:56%;background:#64748b"></span></div>
+              <b>10건 · 56%</b>
+            </li>
+            <li>
+              <span class="st-name">공개 디렉토리 · 지도 정보</span>
+              <div class="st-track"><span style="width:22%;background:#3b82f6"></span></div>
+              <b>4건 · 22%</b>
+            </li>
+            <li>
+              <span class="st-name">블로그 · 커뮤니티</span>
+              <div class="st-track"><span style="width:17%;background:#f59e0b"></span></div>
+              <b>3건 · 17%</b>
+            </li>
+            <li>
+              <span class="st-name">자사(강남 OO피부과) 공식 홈페이지</span>
+              <div class="st-track"><span style="width:6%;background:#1e3a8a"></span></div>
+              <b>1건 · 6%</b>
+            </li>
+          </ul>
+          <div class="box-foot">
+            인용 출처의 <b>절반 이상이 경쟁 병원 홈페이지</b> — 자사 공식 정보의 구조화·노출 보완이 우선입니다.
+          </div>
+        </section>
+      </div>
+
+      <section class="box gap-box">
+        <div class="box-head">
+          <h3>경쟁 언급 격차 (예시)</h3>
+          <span class="sample-tag">예시 샘플 지표</span>
+        </div>
+        <div class="table-scroll">
+          <table class="r-table gap-table">
+            <thead>
+              <tr>
+                <th>병원 (가상 예시)</th>
+                <th>답변 내 언급</th>
+                <th>인용 출처 수</th>
+                <th>자사 홈페이지 인용</th>
+                <th>보유 구조화 데이터</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="self-row">
+                <td><b>강남 OO피부과의원</b> <span class="mini-tag">자사 · 가상</span></td>
+                <td><b>2 / 20</b> (10%)</td>
+                <td>3건</td>
+                <td>1건</td>
+                <td>MedicalClinic · LocalBusiness</td>
+              </tr>
+              <tr>
+                <td>경쟁 A의원 <span class="mini-tag gray">가상 예시</span></td>
+                <td>9 / 20 (45%)</td>
+                <td>12건</td>
+                <td>6건</td>
+                <td>MedicalClinic · Physician · FAQPage</td>
+              </tr>
+              <tr>
+                <td>경쟁 B의원 <span class="mini-tag gray">가상 예시</span></td>
+                <td>6 / 20 (30%)</td>
+                <td>9건</td>
+                <td>4건</td>
+                <td>MedicalClinic · FAQPage</td>
+              </tr>
+              <tr>
+                <td>공개 디렉토리 · 블로그</td>
+                <td>14 / 20 (70%)</td>
+                <td>21건</td>
+                <td>—</td>
+                <td>해당 없음</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="fineprint">
+          ※ 위 표는 공개 답변에서 관찰된 인용 빈도를 가정해 만든 예시 샘플입니다. 특정 의료기관의 우열을 주장하거나 비방하기 위한 비교가 아니며,
+          실제 서비스의 경쟁 분석은 공개된 인용 현황 모니터링에 한정합니다.
+        </p>
+      </section>
+
+      <footer class="r-foot">
+        <span>클리닉GEO · AI 검색 노출 진단 리포트 (예시 샘플)</span>
+        <span>1 / 2</span>
+      </footer>
+    </article>
+
+    <!-- ======================================================= PAGE 2 -->
+    <article class="page" id="page-2">
+      <header class="r-header slim">
+        <div class="r-header-top">
+          <div class="r-brand">
+            <span class="r-mark" aria-hidden="true">G</span>
+            <span>클리닉GEO <small>기술 체크리스트 · 30일 액션 플랜</small></span>
+          </div>
+          <span class="r-sample-badge">예시 샘플 · 가상 병원</span>
+        </div>
+      </header>
+
+      <section class="box checklist-box">
+        <div class="box-head">
+          <h3>기술 · 구조화 체크리스트 (15항목)</h3>
+          <span class="sample-tag">예시 샘플 데이터</span>
+        </div>
+        <div class="table-scroll">
+          <table class="r-table check-table">
+            <thead>
+              <tr>
+                <th class="col-no">#</th>
+                <th>점검 항목</th>
+                <th>상태</th>
+                <th class="col-pt">점수</th>
+                <th>발견 내용 · 개선 포인트</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="col-no">1</td>
+                <td>HTTPS 접속</td>
+                <td><span class="pill pass">통과</span></td>
+                <td class="col-pt"><b>3</b>/3</td>
+                <td>정상 (TLS 인증서 유효)</td>
+              </tr>
+              <tr>
+                <td class="col-no">2</td>
+                <td>타이틀(title)</td>
+                <td><span class="pill pass">통과</span></td>
+                <td class="col-pt"><b>6</b>/6</td>
+                <td>“강남 OO피부과의원 | 여드름·기미·토닝” (26자)</td>
+              </tr>
+              <tr>
+                <td class="col-no">3</td>
+                <td>메타 설명(description)</td>
+                <td><span class="pill warn">보완</span></td>
+                <td class="col-pt"><b>2</b>/5</td>
+                <td>38자로 짧음 → 진료과·지역·핵심 안내 포함 50~160자로 보강</td>
+              </tr>
+              <tr>
+                <td class="col-no">4</td>
+                <td>canonical</td>
+                <td><span class="pill pass">통과</span></td>
+                <td class="col-pt"><b>3</b>/3</td>
+                <td>https://www.oo-derma.example/ 자기 참조</td>
+              </tr>
+              <tr>
+                <td class="col-no">5</td>
+                <td>모바일 viewport · html lang</td>
+                <td><span class="pill pass">통과</span></td>
+                <td class="col-pt"><b>5</b>/5</td>
+                <td>viewport width=device-width · lang="ko"</td>
+              </tr>
+              <tr>
+                <td class="col-no">6</td>
+                <td>Open Graph</td>
+                <td><span class="pill warn">보완</span></td>
+                <td class="col-pt"><b>2</b>/4</td>
+                <td>og:title만 있음 → og:image(1200×630), og:description 추가</td>
+              </tr>
+              <tr>
+                <td class="col-no">7</td>
+                <td>색인 허용 (noindex 아님)</td>
+                <td><span class="pill pass">통과</span></td>
+                <td class="col-pt"><b>4</b>/4</td>
+                <td>robots meta 없음 · 색인 가능 상태</td>
+              </tr>
+              <tr>
+                <td class="col-no">8</td>
+                <td>robots.txt AI 크롤러 정책</td>
+                <td><span class="pill warn">보완</span></td>
+                <td class="col-pt"><b>6</b>/10</td>
+                <td>GPTBot·PerplexityBot 허용 / <b>ClaudeBot 차단 → 허용 검토</b> / OAI-SearchBot·Google-Extended 미선언</td>
+              </tr>
+              <tr>
+                <td class="col-no">9</td>
+                <td>llms.txt</td>
+                <td><span class="pill fail">미흡</span></td>
+                <td class="col-pt"><b>0</b>/9</td>
+                <td>/llms.txt 없음(404) → 병원·진료과·의료진·FAQ 요약을 담은 llms.txt 작성</td>
+              </tr>
+              <tr>
+                <td class="col-no">10</td>
+                <td>llms-full.txt</td>
+                <td><span class="pill fail">미흡</span></td>
+                <td class="col-pt"><b>0</b>/2</td>
+                <td>선택 항목 · llms.txt 작성 후 상세 버전 추가 권장</td>
+              </tr>
+              <tr>
+                <td class="col-no">11</td>
+                <td>sitemap.xml</td>
+                <td><span class="pill warn">보완</span></td>
+                <td class="col-pt"><b>2</b>/4</td>
+                <td>/sitemap.xml 존재하나 robots.txt에 Sitemap 선언 없음</td>
+              </tr>
+              <tr>
+                <td class="col-no">12</td>
+                <td>MedicalClinic/Dentist · Physician JSON-LD</td>
+                <td><span class="pill warn">보완</span></td>
+                <td class="col-pt"><b>8</b>/13</td>
+                <td>MedicalClinic 있음 (name·address·telephone) / <b>Physician(의료진) 없음</b> → 대표원장·전문의 정보 추가</td>
+              </tr>
+              <tr>
+                <td class="col-no">13</td>
+                <td>FAQPage JSON-LD</td>
+                <td><span class="pill fail">미흡</span></td>
+                <td class="col-pt"><b>0</b>/6</td>
+                <td>FAQ 구조·스키마 없음 → 원장 검수 FAQ 12문항 작성 후 FAQPage 추가</td>
+              </tr>
+              <tr>
+                <td class="col-no">14</td>
+                <td>LocalBusiness · Organization / WebSite</td>
+                <td><span class="pill warn">보완</span></td>
+                <td class="col-pt"><b>5</b>/6</td>
+                <td>LocalBusiness·Organization 있음 / WebSite(@id) 미선언</td>
+              </tr>
+              <tr>
+                <td class="col-no">15</td>
+                <td>콘텐츠 구조 · 답변 준비</td>
+                <td><span class="pill warn">보완</span></td>
+                <td class="col-pt"><b>12</b>/20</td>
+                <td>H1 1개 ✓ · H2/H3 5개 ✓ · 질문형 제목 1개 · FAQ 섹션 없음 · 수정일 ✓ · 이미지 alt 40%</td>
+              </tr>
+            </tbody>
+            <tfoot>
+              <tr>
+                <td colspan="3"><b>합계</b></td>
+                <td class="col-pt"><b>58</b>/100</td>
+                <td>등급 C · 보완 필요 (A≥85 · B≥70 · C≥55 · D≥40 · F&lt;40)</td>
+              </tr>
+            </tfoot>
+          </table>
+        </div>
+      </section>
+
+      <section class="plan-section">
+        <div class="plan-head">
+          <div>
+            <h3>30일 실행 플랜</h3>
+            <p>기술 기반 → 구조화 데이터 → 콘텐츠·외부 출처 → 기준선 측정 순서. 모든 콘텐츠는 병원 계정 게시 · 원장님 승인 후 진행합니다.</p>
+          </div>
+          <span class="sample-tag">예시 샘플 데이터</span>
+        </div>
+        <div class="plan-grid">
+          <div class="plan-card">
+            <span class="plan-when">WEEK 1</span>
+            <h4>기술 기반 정리</h4>
+            <ul>
+              <li>robots.txt: ClaudeBot 허용 검토, OAI-SearchBot·Google-Extended 정책 명시</li>
+              <li>llms.txt 작성 · robots.txt에 Sitemap 선언</li>
+              <li>meta description 50~160자 보강, og:image 추가</li>
+            </ul>
+            <span class="plan-effect">기대 효과 · +20~25점 <em>(예상)</em></span>
+          </div>
+          <div class="plan-card">
+            <span class="plan-when">WEEK 2</span>
+            <h4>구조화 데이터 보강</h4>
+            <ul>
+              <li>Physician(대표원장·전문의), FAQPage, WebSite JSON-LD 추가</li>
+              <li>MedicalClinic에 medicalSpecialty·availableService·openingHours 보강</li>
+              <li>원장 검수 FAQ 12문항 작성 (사실 정보만)</li>
+            </ul>
+            <span class="plan-effect">기대 효과 · +12~16점 <em>(예상)</em></span>
+          </div>
+          <div class="plan-card">
+            <span class="plan-when">WEEK 3</span>
+            <h4>콘텐츠 · 외부 출처</h4>
+            <ul>
+              <li>질문형 H2/H3 4개, 시술 안내 페이지 4개 (치료효과·경험담 표현 배제)</li>
+              <li>이미지 alt 정리 (전체 이미지의 80% 이상 목표)</li>
+              <li>공개 디렉토리·지도 프로필 3곳 정합성 점검표 작성</li>
+            </ul>
+            <span class="plan-effect">기대 효과 · +5~8점 <em>(예상)</em></span>
+          </div>
+          <div class="plan-card">
+            <span class="plan-when">WEEK 4</span>
+            <h4>기준선 측정 · 리포트</h4>
+            <ul>
+              <li>표준 질의 20개 고정 (지역·시술·증상 조합)</li>
+              <li>4개 플랫폼 주 1회 반복 측정 시작</li>
+              <li>기준선 리포트 확정 · 다음 달 30일 플랜 수립</li>
+            </ul>
+            <span class="plan-effect">기대 효과 · 추세 측정 시작 <em>(보장 아님)</em></span>
+          </div>
+        </div>
+      </section>
+
+      <section class="compliance-note">
+        <h3>컴플라이언스 · 면책 안내</h3>
+        <div class="cn-grid">
+          <p>
+            <b>예시 데이터 안내</b> — 본 리포트의 병원명(강남 OO피부과의원), 경쟁 병원, 모든 점수·언급률·인용 출처 수치는
+            가상의 예시 샘플 데이터입니다. 실제 병원의 진단 결과가 아니며, AI 검색 노출이나 환자 유입을 보장하지 않습니다.
+          </p>
+          <p>
+            <b>의료법 기준 안내</b> — 클리닉GEO는 의료광고 대행이 아닌 기술 최적화·모니터링 서비스입니다. 모든 콘텐츠는 병원(의료인) 명의로 게시하고
+            원장님 승인을 거치며, 의료법 제56조·제57조 및 시행령 제23조·제24조에 따라 치료 효과 보장·환자 경험담·타 기관 비교·인증·추천·과장 표현을 사용하지 않습니다.
+          </p>
+        </div>
+      </section>
+
+      <footer class="r-foot">
+        <span>클리닉GEO · AI 검색 노출 진단 리포트 (예시 샘플) · wjdtpgns2025@gmail.com</span>
+        <span>2 / 2</span>
+      </footer>
+    </article>
+  </main>
+</body>
+</html>

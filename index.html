@@ -1,0 +1,1312 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI는 우리 병원을 정확히 읽고 있을까요? | 클리닉GEO</title>
+  <meta name="description" content="ChatGPT·Perplexity·Google AI Overview·네이버 AI 검색이 병원을 답할 때 정확한 진료 정보가 근거로 인용되도록 구조화 데이터·llms.txt·FAQ를 정리하고 월간 인용률을 측정하는 병의원 전용 구독 서비스입니다.">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://clinic-geo.example/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="클리닉GEO">
+  <meta property="og:title" content="AI는 우리 병원을 정확히 읽고 있을까요? | 클리닉GEO">
+  <meta property="og:description" content="성형외과·피부과·치과 전용 AI 검색(GEO/AEO) 노출 관리. 의료법 제56조 기준을 지킨 기술 최적화·정보 구조화·객관적 인용률 모니터링.">
+  <meta property="og:url" content="https://clinic-geo.example/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#f8f8f7">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://clinic-geo.example/#org",
+        "name": "클리닉GEO",
+        "description": "성형외과·피부과·치과 병의원 전용 AI 검색(GEO/AEO) 노출 관리 서비스",
+        "url": "https://clinic-geo.example/",
+        "areaServed": "KR",
+        "knowsAbout": ["GEO", "AEO", "의료기관 구조화 데이터", "llms.txt", "AI 검색 인용률 모니터링"]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://clinic-geo.example/#website",
+        "url": "https://clinic-geo.example/",
+        "name": "클리닉GEO",
+        "inLanguage": "ko-KR",
+        "publisher": { "@id": "https://clinic-geo.example/#org" }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "AI 검색 노출이나 환자 유입을 100% 보장하나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "아니요. 보장하지 않습니다. 각 AI 플랫폼의 답변 생성 방식은 외부에서 통제할 수 없습니다. 클리닉GEO는 병원이 통제할 수 있는 정확한 진료 정보 구조(JSON-LD, llms.txt, FAQ, 메타데이터, 외부 프로필 정합성)를 최적화하고, 4개 플랫폼의 인용 여부를 같은 질의 세트로 반복 측정해 투명하게 리포트합니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "의료법 제56조 의료광고 규정에 걸리지 않나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "클리닉GEO는 의료광고 대행이 아닌 기술 최적화·모니터링 서비스입니다. 모든 콘텐츠는 병원(의료인) 명의로 게시하고 원장님의 승인을 거치며, 치료 효과 보장·환자 경험담·타 기관 비교·인증·추천·과장 표현을 사용하지 않습니다. 의료법 제56조와 제57조, 의료법 시행령 제23조의 금지 기준을 준수합니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "기존 블로그 대행사와 무엇이 다른가요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "기존 블로그 대행은 검색 상위 노출을 위한 글 발행에 중심이 있습니다. 클리닉GEO는 AI가 답변에 인용할 수 있는 구조화 데이터(MedicalClinic·Dentist·Physician·FAQPage JSON-LD), llms.txt, robots.txt AI 크롤러 정책, 명확한 Q&A형 콘텐츠, 공개 출처·프로필 정합성을 정리하고 4개 AI 플랫폼의 인용률을 월 단위로 측정합니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "어떤 병원에 적합한가요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "성형외과·피부과·치과 중 홈페이지가 있고, 진료 정보·시술 안내·의료진 정보를 정확하게 정리해 AI 검색에서의 인용 여부를 측정하고 싶은 의원에 적합합니다. 홈페이지가 없거나 리뉴얼이 필요하면 별도 협의합니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "환자 후기나 체험담을 활용하나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "아니요. 환자 경험담·후기·시술 전후 사진은 수집하거나 광고에 활용하지 않습니다. 의료법 제56조 제2항 제2호(치료경험담 등 치료 효과 오인 우려 광고 금지)를 고려해 사실 정보와 공식 진료 안내만 다룹니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "결과는 언제부터 확인할 수 있나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "기술 세팅(JSON-LD, llms.txt, robots.txt, 메타데이터)은 반영에 1~2주가 걸리며, AI 검색 인용률 변화는 보통 4~8주 이상의 추세로 관찰합니다. 인용 여부와 시점은 각 AI 플랫폼에 따라 달라지므로 보장하지 않습니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "초기 세팅만 진행하고 해지할 수 있나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "계약 기간과 해지 조건은 상담 시 협의합니다. 초기 세팅으로 만든 JSON-LD, llms.txt, robots.txt, 메타데이터 등 산출물은 병원 소유로 이관되며, 이후 병원 담당자 또는 다른 대행사가 이어서 관리할 수 있습니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "가격은 협의할 수 있나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "표시된 금액은 제안가이며 부가세 별도입니다. 지점 수, 시술·진료과 수, 월 콘텐츠 양, 외부 출처 범위에 따라 조정 가능합니다. 무료 1장 진단은 조건 없이 제공합니다."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+
+  <!-- ============================================================ Announcement -->
+  <div class="announce" role="note">
+    <span class="announce-pill">원칙</span>
+    <span>의료법 제56조·제57조 기준 준수 · AI 검색 노출·환자 유입 보장 없음</span>
+    <a href="#compliance">기준 보기 →</a>
+  </div>
+
+  <!-- ============================================================ Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="클리닉GEO 홈">
+        <span class="brand-mark" aria-hidden="true">G</span>
+        <span class="brand-name">클리닉GEO</span>
+        <small class="brand-tag mono">BETA</small>
+      </a>
+
+      <nav class="nav" id="primary-nav" aria-label="주요 메뉴">
+        <a href="#problem">왜 필요한가</a>
+        <a href="#service">포함 서비스</a>
+        <a href="#specialties">진료과별</a>
+        <a href="#checklist">진단 항목</a>
+        <a href="#process">진행 과정</a>
+        <a href="#compliance">의료법</a>
+        <a href="#pricing">요금</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="header-text-link" href="./sample-report/index.html">샘플 리포트</a>
+        <a class="btn btn-primary btn-sm header-cta" href="#contact">무료 진단</a>
+        <button class="nav-toggle" id="nav-toggle" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="primary-nav">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="scroll-progress" aria-hidden="true"><span id="scroll-progress-bar"></span></div>
+  </header>
+
+  <main id="main">
+    <!-- ============================================================ Hero -->
+    <section class="hero" id="top">
+      <div class="container hero-copy-wrap">
+        <div class="hero-copy">
+          <h1>AI는 우리 병원을<br>정확히 읽고 있을까요?</h1>
+          <p class="hero-lead">
+            ChatGPT · Perplexity · Google AI Overview · 네이버 AI 검색이 답을 만들 때,
+            <strong>우리 병원의 정확한 진료 정보가 근거로 인용되도록</strong> 구조를 정리하고
+            <strong>월간 인용률을 투명하게 측정</strong>합니다.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary btn-lg" href="#contact">
+              무료 1장 진단 신청
+            </a>
+            <a class="text-link hero-secondary" href="./sample-report/index.html">샘플 리포트 보기</a>
+          </div>
+          <ul class="hero-assurances" aria-label="기본 원칙">
+            <li>의료법 제56조 기준 준수</li>
+            <li>보장 · 과장 문구 없음</li>
+            <li>무료 진단은 1페이지 리포트</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="hero-band">
+        <div class="container">
+          <div class="hero-visual">
+            <div class="hero-window">
+              <div class="hero-window-bar">
+                <span class="hw-brand"><span class="hw-logo" aria-hidden="true">G</span>클리닉GEO · 진단 스니펫</span>
+                <span class="hw-url mono">oo-derma.example</span>
+                <span class="hw-meta">무료 1장 진단 · 15항목 100점</span>
+              </div>
+
+              <div class="dossier" role="group" aria-label="무료 진단 스니펫 예시 화면 (가상 데이터)">
+                <div class="dossier-top">
+                  <span class="dossier-id mono"><i aria-hidden="true"></i>READINESS SNIPPET</span>
+                  <span class="sample-tag">예시 화면 · 가상 데이터</span>
+                </div>
+
+            <div class="dossier-query">
+              <span class="dq-label mono">샘플 질의</span>
+              <p class="dq-text">“강남 피부과, 여드름 흉터 상담 잘하는 곳 추천해줘”</p>
+            </div>
+
+            <div class="dossier-score">
+              <div class="ds-total">
+                <span class="ds-label mono">종합 준비도</span>
+                <div class="ds-number">58<em>/100</em></div>
+                <span class="grade-chip">등급 C · 보완 필요</span>
+              </div>
+              <table class="ds-table">
+                <caption class="sr-only">영역별 진단 점수 예시</caption>
+                <tbody>
+                  <tr>
+                    <th scope="row">기술 · SEO</th>
+                    <td class="ds-bar"><span style="width:83%"></span></td>
+                    <td class="ds-pts mono">25/30</td>
+                  </tr>
+                  <tr class="warn">
+                    <th scope="row">AI 크롤러</th>
+                    <td class="ds-bar"><span style="width:32%"></span></td>
+                    <td class="ds-pts mono">8/25</td>
+                  </tr>
+                  <tr class="warn">
+                    <th scope="row">구조화 데이터</th>
+                    <td class="ds-bar"><span style="width:52%"></span></td>
+                    <td class="ds-pts mono">13/25</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">콘텐츠 · 답변</th>
+                    <td class="ds-bar"><span style="width:60%"></span></td>
+                    <td class="ds-pts mono">12/20</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="dossier-code">
+              <div class="dc-head">
+                <span class="mono">구조화 데이터 · JSON-LD 발췌</span>
+                <span class="dc-state mono">FAQPage 없음</span>
+              </div>
+              <pre tabindex="0" aria-label="JSON-LD 구조화 데이터 발췌 예시"><code>{
+  <span class="tk">"@context"</span>: <span class="ts">"https://schema.org"</span>,
+  <span class="tk">"@type"</span>: <span class="ts">"MedicalClinic"</span>,
+  <span class="tk">"name"</span>: <span class="ts">"OO피부과의원"</span>,
+  <span class="tk">"medicalSpecialty"</span>: <span class="ts">"Dermatology"</span>,
+  <span class="tk">"physician"</span>: { <span class="tk">"@type"</span>: <span class="ts">"Physician"</span>, <span class="tk">"name"</span>: <span class="ts">"김OO"</span> }
+}</code></pre>
+            </div>
+
+            <div class="dossier-bots">
+              <div class="db-head mono">AI 크롤러 상태 · robots.txt</div>
+              <ul class="db-grid">
+                <li><span class="bot mono">GPTBot</span><span class="st ok">허용</span></li>
+                <li><span class="bot mono">OAI-SearchBot</span><span class="st ok">허용</span></li>
+                <li><span class="bot mono">PerplexityBot</span><span class="st ok">허용</span></li>
+                <li><span class="bot mono">ClaudeBot</span><span class="st bad">차단</span></li>
+                <li><span class="bot mono">Google-Extended</span><span class="st ok">허용</span></li>
+              </ul>
+            </div>
+
+                <div class="dossier-foot">
+                  <span>샘플 리포트와 동일한 15항목 · 100점 기준</span>
+                  <span class="mono">25 + 8 + 13 + 12 = 58</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================ Index band -->
+    <!-- ============================================================ Problem -->
+    <section class="section problem" id="problem">
+      <div class="container">
+        <div class="sec-head split">
+          <div class="sh-main">
+            <h2>검색 1페이지가 아니라,<br><span class="accent">AI가 만든 답변 안</span>에 들어가야 합니다</h2>
+          </div>
+          <p class="sh-side">
+            예전에는 검색 결과에서 링크를 골라 클릭했습니다. 이제는 AI에게 질문하고,
+            AI가 정리한 <strong>하나의 답변과 3~5개의 근거 출처</strong>를 봅니다.
+            그래서 병원의 진료 정보가 AI가 읽을 수 있는 형태로 정리되어 있는지 점검할 필요가 있습니다.
+          </p>
+        </div>
+
+        <div class="shift">
+          <article class="shift-col shift-before">
+            <div class="shift-kicker"><span class="mono">BEFORE</span><span>키워드 검색</span></div>
+            <h3 class="shift-title">“강남 피부과” 검색 → 링크 10개 중 하나를 클릭</h3>
+            <ol class="serp-list" aria-label="검색 결과 예시 화면 (가상 데이터)">
+              <li><span class="serp-rank mono">1</span><span class="serp-title">경쟁 A의원 공식 홈페이지</span><span class="serp-url mono">a-clinic.example</span></li>
+              <li><span class="serp-rank mono">2</span><span class="serp-title">피부과 진료 정보 블로그</span><span class="serp-url mono">blog.example</span></li>
+              <li class="mine"><span class="serp-rank mono">4</span><span class="serp-title">OO피부과의원 공식 홈페이지</span><span class="serp-url mono">oo-derma.example</span></li>
+              <li class="dim"><span class="serp-rank mono">6</span><span class="serp-title">지역 생활 정보 카페</span><span class="serp-url mono">cafe.example</span></li>
+            </ol>
+            <p class="shift-note">환자가 직접 클릭하고 비교해야 내원으로 이어집니다.</p>
+          </article>
+
+          <article class="shift-col shift-after">
+            <div class="shift-kicker"><span class="mono">NOW</span><span>AI 검색</span></div>
+            <h3 class="shift-title">“강남 피부과 추천해줘” → AI가 정리한 답변 1개</h3>
+            <div class="ai-quote">
+              <p class="ai-q-line"><span class="ai-q-mark mono">Q</span> 강남 피부과 추천해줘</p>
+              <p class="ai-a-line">
+                강남 지역 피부과를 찾고 계시네요. 공개된 진료 정보와 상담 안내가 잘 정리된 곳으로
+                <b>경쟁 A의원</b><sup class="cite">1</sup>, <b>경쟁 B의원</b><sup class="cite">2</sup> 등이 언급됩니다.
+                여드름 흉터 상담은 진료 과목과 의료진 정보가 명확한 곳에서 확인하시는 것이 좋습니다<sup class="cite">3</sup>.
+              </p>
+              <p class="ai-miss"><span class="x-mark" aria-hidden="true">✕</span> 답변 인용 출처 3곳에 <b>OO피부과의원</b> 없음 <span class="sample-inline mono">예시 화면 · 가상 데이터</span></p>
+            </div>
+            <p class="shift-note">환자는 답변 하나를 보고 다른 병원을 고르게 됩니다.</p>
+          </article>
+        </div>
+
+        <div class="problem-ledger">
+          <article class="pl-row">
+            <span class="pl-no mono">01</span>
+            <h3>AI가 읽을 구조가 없습니다</h3>
+            <p>
+              AI 검색은 일반 이미지·문장보다 <strong>구조화된 정보</strong>를 신뢰해서 인용합니다.
+              MedicalClinic·Physician·FAQPage 같은 JSON-LD, llms.txt, 명확한 제목 구조가 없다면
+              병원 정보는 “읽히지 않는 글”로 남습니다.
+            </p>
+          </article>
+          <article class="pl-row">
+            <span class="pl-no mono">02</span>
+            <h3>인용할 근거가 경쟁 병원에 쏠려 있습니다</h3>
+            <p>
+              AI는 한두 개의 출처만 보고 답하지 않습니다. 병원 공식 홈페이지, 공개 디렉토리,
+              지도·진료 정보 채널의 <strong>병원명·주소·진료과·의료진 정보가 서로 다르면</strong>
+              인용 우선순위에서 밀릴 수 있습니다.
+            </p>
+          </article>
+          <article class="pl-row">
+            <span class="pl-no mono">03</span>
+            <h3>노출 여부를 측정할 기준이 없습니다</h3>
+            <p>
+              “요즘 AI가 우리 병원을 언급하나?”를 감으로 판단하면 개선도, 보고도 불가능합니다.
+              <strong>같은 질의 세트로 4개 플랫폼을 반복 측정</strong>하고 추세를 남겨야
+              무엇을 고칠지 보입니다.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================ Service -->
+    <section class="section service" id="service">
+      <div class="container">
+        <div class="sec-head ledger">
+          <div>
+            <h2>하는 일은 딱 네 가지입니다</h2>
+          </div>
+          <p class="sh-side">
+            광고 문구를 지어내는 일이 아닙니다. 병원이 이미 가진 정확한 진료 정보를
+            AI가 읽고 인용하기 좋은 형태로 정리하고, 그 결과를 측정합니다.
+          </p>
+        </div>
+
+        <ol class="service-ledger">
+          <li class="sl-row">
+            <span class="sl-no mono">01</span>
+            <div class="sl-main">
+              <span class="sl-kicker mono">TECHNICAL</span>
+              <h3>기술 기반 최적화</h3>
+              <p>AI 크롤러가 병원 정보를 정확히 읽고 구조를 이해할 수 있도록 기술 기반을 정리합니다.</p>
+            </div>
+            <ul class="sl-items">
+              <li>MedicalClinic / Dentist / Physician / FAQPage JSON-LD</li>
+              <li>llms.txt · llms-full.txt 작성</li>
+              <li>robots.txt AI 크롤러(GPTBot·OAI-SearchBot·PerplexityBot·ClaudeBot·Google-Extended) 정책</li>
+              <li>title · meta description · canonical · Open Graph · sitemap 점검</li>
+            </ul>
+          </li>
+
+          <li class="sl-row">
+            <span class="sl-no mono">02</span>
+            <div class="sl-main">
+              <span class="sl-kicker mono">CONTENT</span>
+              <h3>주간 정보성 콘텐츠 <small>(원장 검수)</small></h3>
+              <p>질문에 답하는 사실 중심의 진료 정보를 만듭니다. 모든 콘텐츠는 병원 명의로 게시하고 원장님이 승인합니다.</p>
+            </div>
+            <ul class="sl-items">
+              <li>Q&amp;A·FAQ형 진료 안내 (시술 절차, 준비사항, 진료 시간, 비급여 안내)</li>
+              <li>질문형 제목(H2/H3)과 짧은 답변 구조</li>
+              <li>치료 효과 보장·환자 경험담·비교·과장 표현 배제</li>
+              <li>의료진 약력·전문 분야 등 사실 정보 정리</li>
+            </ul>
+          </li>
+
+          <li class="sl-row">
+            <span class="sl-no mono">03</span>
+            <div class="sl-main">
+              <span class="sl-kicker mono">OFF-SITE</span>
+              <h3>외부 출처 · 프로필 정합성 관리</h3>
+              <p>AI가 참고하는 공개 채널의 병원 정보가 공식 홈페이지와 어긋나지 않도록 점검합니다.</p>
+            </div>
+            <ul class="sl-items">
+              <li>공개 디렉토리·지도·진료 정보 채널의 병원명·주소·전화·진료과 일치 여부 확인</li>
+              <li>홈페이지와 외부 프로필 간 정보 불일치 목록 정리 및 수정 요청 가이드</li>
+              <li>공식 홈페이지 외 채널은 병원 계정 범위 내에서 관리 지원</li>
+            </ul>
+          </li>
+
+          <li class="sl-row">
+            <span class="sl-no mono">04</span>
+            <div class="sl-main">
+              <span class="sl-kicker mono">MEASUREMENT</span>
+              <h3>월간 AI 인용률 리포트</h3>
+              <p>같은 질의 세트를 4개 AI 플랫폼에 반복해 인용 여부와 출처 유형의 변화를 추적합니다.</p>
+            </div>
+            <ul class="sl-items">
+              <li>ChatGPT · Perplexity · Google AI Overview · 네이버 AI 검색</li>
+              <li>브랜드 언급률·인용 출처 유형·변화 추이 (확인된 범위만 표기)</li>
+              <li>의료법 관점 점검 결과와 다음 달 30일 액션 플랜</li>
+              <li>측정 방법·질의 세트 공개 — 재현 가능한 리포트</li>
+            </ul>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============================================================ Specialty tabs -->
+    <section class="section specialty" id="specialties">
+      <div class="container">
+        <div class="sec-head stack">
+          <h2>같은 “AI 검색”도 진료과에 따라<br>읽히는 필드가 다릅니다</h2>
+          <p>
+            환자가 실제로 AI에게 던지는 질문 유형과, 해당 진료과에 추가하는 구조화 데이터를 비교해 보세요.
+            아래 내용은 모두 <strong>예시 화면 · 가상 데이터</strong>이며, 특정 병원의 결과를 나타내지 않습니다.
+          </p>
+        </div>
+
+        <div class="spec-tabs">
+          <div class="spec-tablist" role="tablist" aria-label="진료과목 선택">
+            <button class="spec-tab" type="button" role="tab" id="spec-tab-plastic" aria-selected="true" aria-controls="spec-panel-plastic" data-key="plastic" data-spec="성형외과">
+              <span class="mono">01</span>성형외과
+            </button>
+            <button class="spec-tab" type="button" role="tab" id="spec-tab-skin" aria-selected="false" aria-controls="spec-panel-skin" data-key="skin" data-spec="피부과" tabindex="-1">
+              <span class="mono">02</span>피부과
+            </button>
+            <button class="spec-tab" type="button" role="tab" id="spec-tab-dental" aria-selected="false" aria-controls="spec-panel-dental" data-key="dental" data-spec="치과" tabindex="-1">
+              <span class="mono">03</span>치과
+            </button>
+          </div>
+
+          <!-- 성형외과 -->
+          <div class="spec-panel" id="spec-panel-plastic" role="tabpanel" aria-labelledby="spec-tab-plastic" data-panel="plastic">
+            <div class="sp-questions">
+              <div class="sp-label mono">환자가 AI에게 묻는 질문 예시</div>
+              <ol class="q-list">
+                <li><span class="q-no mono">Q1</span><p>“강남 성형외과, 눈매교정 상담 잘하는 곳 추천해줘”</p></li>
+                <li><span class="q-no mono">Q2</span><p>“쌍꺼풀 재수술 상담 전에 뭘 확인해야 해?”</p></li>
+                <li><span class="q-no mono">Q3</span><p>“압구정 코 성형 상담 가능한 곳과 진료 시간 알려줘”</p></li>
+              </ol>
+              <div class="sp-foot">
+                <a class="text-link spec-apply" href="#contact" data-spec="성형외과">성형외과로 무료 진단 신청</a>
+              </div>
+            </div>
+            <div class="sp-data">
+              <div class="sp-label mono">추가되는 구조화 데이터</div>
+              <dl class="type-list">
+                <div><dt><code>MedicalClinic</code></dt><dd>name · address · telephone · <b>medicalSpecialty: "PlasticSurgery"</b></dd></div>
+                <div><dt><code>Physician</code></dt><dd>대표원장 이름 · 전문의 여부 · 주 진료 분야</dd></div>
+                <div><dt><code>FAQPage</code></dt><dd>원장 검수 FAQ 6~12문항 (상담 절차·준비사항·회복 기간 안내)</dd></div>
+              </dl>
+              <pre class="code-block" tabindex="0" aria-label="성형외과 JSON-LD 예시"><code>{
+  <span class="tk">"@context"</span>: <span class="ts">"https://schema.org"</span>,
+  <span class="tk">"@type"</span>: <span class="ts">"MedicalClinic"</span>,
+  <span class="tk">"name"</span>: <span class="ts">"OO성형외과의원"</span>,
+  <span class="tk">"medicalSpecialty"</span>: <span class="ts">"PlasticSurgery"</span>,
+  <span class="tk">"availableService"</span>: [{ <span class="tk">"@type"</span>: <span class="ts">"MedicalProcedure"</span>, <span class="tk">"name"</span>: <span class="ts">"눈매교정"</span> }]
+}</code></pre>
+              <div class="faq-sample">
+                <span class="fs-tag mono">FAQ 예시</span>
+                <p class="fs-q"><span class="mono">Q.</span> 쌍꺼풀 재수술은 첫 수술 후 언제 상담할 수 있나요?</p>
+                <p class="fs-a">A. 조직 회복 상태와 개인차에 따라 상담 가능 시점이 달라지므로, 내원 상담에서 의료진이 직접 확인합니다.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- 피부과 -->
+          <div class="spec-panel" id="spec-panel-skin" role="tabpanel" aria-labelledby="spec-tab-skin" data-panel="skin" hidden>
+            <div class="sp-questions">
+              <div class="sp-label mono">환자가 AI에게 묻는 질문 예시</div>
+              <ol class="q-list">
+                <li><span class="q-no mono">Q1</span><p>“강남 피부과, 여드름 흉터 상담 잘하는 곳 추천해줘”</p></li>
+                <li><span class="q-no mono">Q2</span><p>“기미 치료 전에 확인해야 할 게 있어?”</p></li>
+                <li><span class="q-no mono">Q3</span><p>“토닝 시술 후 주의사항 알려줘”</p></li>
+              </ol>
+              <div class="sp-foot">
+                <a class="text-link spec-apply" href="#contact" data-spec="피부과">피부과로 무료 진단 신청</a>
+              </div>
+            </div>
+            <div class="sp-data">
+              <div class="sp-label mono">추가되는 구조화 데이터</div>
+              <dl class="type-list">
+                <div><dt><code>MedicalClinic</code></dt><dd>name · address · telephone · <b>medicalSpecialty: "Dermatology"</b></dd></div>
+                <div><dt><code>Physician</code> <code>LocalBusiness</code></dt><dd>대표원장 정보 + 주소·영업시간·좌표</dd></div>
+                <div><dt><code>FAQPage</code></dt><dd>원장 검수 FAQ 6~12문항 (시술 전 확인사항·주의사항 안내)</dd></div>
+              </dl>
+              <pre class="code-block" tabindex="0" aria-label="피부과 JSON-LD 예시"><code>{
+  <span class="tk">"@context"</span>: <span class="ts">"https://schema.org"</span>,
+  <span class="tk">"@type"</span>: <span class="ts">"MedicalClinic"</span>,
+  <span class="tk">"name"</span>: <span class="ts">"OO피부과의원"</span>,
+  <span class="tk">"medicalSpecialty"</span>: <span class="ts">"Dermatology"</span>,
+  <span class="tk">"availableService"</span>: [{ <span class="tk">"@type"</span>: <span class="ts">"MedicalProcedure"</span>, <span class="tk">"name"</span>: <span class="ts">"여드름 흉터 상담"</span> }]
+}</code></pre>
+              <div class="faq-sample">
+                <span class="fs-tag mono">FAQ 예시</span>
+                <p class="fs-q"><span class="mono">Q.</span> 여드름 흉터 시술은 보통 몇 회기로 진행하나요?</p>
+                <p class="fs-a">A. 흉터 유형과 피부 상태에 따라 계획이 달라지며, 구체적인 횟수와 비용은 내원 상담에서 안내합니다.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- 치과 -->
+          <div class="spec-panel" id="spec-panel-dental" role="tabpanel" aria-labelledby="spec-tab-dental" data-panel="dental" hidden>
+            <div class="sp-questions">
+              <div class="sp-label mono">환자가 AI에게 묻는 질문 예시</div>
+              <ol class="q-list">
+                <li><span class="q-no mono">Q1</span><p>“압구정 임플란트 잘하는 치과 알려줘”</p></li>
+                <li><span class="q-no mono">Q2</span><p>“치아 교정 시작 전에 어떤 검사를 해?”</p></li>
+                <li><span class="q-no mono">Q3</span><p>“치과 진료 시간과 야간 진료 여부 궁금해”</p></li>
+              </ol>
+              <div class="sp-foot">
+                <a class="text-link spec-apply" href="#contact" data-spec="치과">치과로 무료 진단 신청</a>
+              </div>
+            </div>
+            <div class="sp-data">
+              <div class="sp-label mono">추가되는 구조화 데이터</div>
+              <dl class="type-list">
+                <div><dt><code>Dentist</code></dt><dd>name · address · telephone · <b>medicalSpecialty: "Dentistry"</b></dd></div>
+                <div><dt><code>Physician</code> <code>LocalBusiness</code></dt><dd>대표원장 정보 + 주소·영업시간·좌표</dd></div>
+                <div><dt><code>FAQPage</code></dt><dd>원장 검수 FAQ 6~12문항 (검사 항목·진료 시간·비급여 안내)</dd></div>
+              </dl>
+              <pre class="code-block" tabindex="0" aria-label="치과 JSON-LD 예시"><code>{
+  <span class="tk">"@context"</span>: <span class="ts">"https://schema.org"</span>,
+  <span class="tk">"@type"</span>: <span class="ts">"Dentist"</span>,
+  <span class="tk">"name"</span>: <span class="ts">"OO치과의원"</span>,
+  <span class="tk">"medicalSpecialty"</span>: <span class="ts">"Dentistry"</span>,
+  <span class="tk">"availableService"</span>: [{ <span class="tk">"@type"</span>: <span class="ts">"MedicalProcedure"</span>, <span class="tk">"name"</span>: <span class="ts">"임플란트 상담"</span> }]
+}</code></pre>
+              <div class="faq-sample">
+                <span class="fs-tag mono">FAQ 예시</span>
+                <p class="fs-q"><span class="mono">Q.</span> 임플란트 상담 시 어떤 검사를 하나요?</p>
+                <p class="fs-a">A. 구강 상태와 잇몸뼈의 양을 확인하기 위해 구강검진과 영상 검사를 진행하고, 결과에 따라 치료 계획과 비용을 안내합니다.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================ Checklist -->
+    <section class="section checklist" id="checklist">
+      <div class="container checklist-grid">
+        <aside class="ck-rail">
+          <h2>무료 1장 진단은<br>15개 항목을 봅니다</h2>
+          <p>
+            공개 홈페이지에서 확인 가능한 신호만 점검합니다.
+            로그인·관리자 권한·홈페이지 수정 권한은 필요 없습니다.
+          </p>
+          <dl class="grade-ledger" aria-label="등급 기준">
+            <div><dt class="mono">A</dt><dd>85점 이상 · 준비 양호</dd></div>
+            <div><dt class="mono">B</dt><dd>70점 이상 · 일부 보완</dd></div>
+            <div><dt class="mono">C</dt><dd>55점 이상 · 보완 필요</dd></div>
+            <div><dt class="mono">D</dt><dd>40점 이상 · 기반 부족</dd></div>
+            <div><dt class="mono">F</dt><dd>40점 미만 · 기반 부족</dd></div>
+          </dl>
+          <p class="ck-note"><span class="mono">NOTE</span>noindex 감지 시 25점 상한 · HTTP 200이 아니면 30점 상한</p>
+        </aside>
+
+        <div class="ck-groups">
+          <details class="ck-group" open>
+            <summary>
+              <span class="cg-code mono">A</span>
+              <span class="cg-name">기술 · SEO 기반</span>
+              <span class="cg-meta mono">7항목 · 30점</span>
+              <span class="cg-toggle" aria-hidden="true"></span>
+            </summary>
+            <ul class="ck-rows">
+              <li><span class="ck-row-label"><b>HTTPS 접속</b><small>https:// 리다이렉트 포함 최종 URL 확인</small></span><span class="ck-pts mono">3점</span></li>
+              <li><span class="ck-row-label"><b>타이틀(title)</b><small>10~65자 · 병원명·지역·진료 분야 포함 여부</small></span><span class="ck-pts mono">6점</span></li>
+              <li><span class="ck-row-label"><b>메타 설명(description)</b><small>50~160자 · 페이지 요약 정보</small></span><span class="ck-pts mono">5점</span></li>
+              <li><span class="ck-row-label"><b>canonical</b><small>대표 URL 선언 여부</small></span><span class="ck-pts mono">3점</span></li>
+              <li><span class="ck-row-label"><b>모바일 viewport · html lang</b><small>width=device-width · lang="ko"</small></span><span class="ck-pts mono">5점</span></li>
+              <li><span class="ck-row-label"><b>Open Graph</b><small>og:title · og:image</small></span><span class="ck-pts mono">4점</span></li>
+              <li><span class="ck-row-label"><b>색인 허용 (noindex 아님)</b><small>meta robots · X-Robots-Tag</small></span><span class="ck-pts mono">4점</span></li>
+            </ul>
+          </details>
+
+          <details class="ck-group">
+            <summary>
+              <span class="cg-code mono">B</span>
+              <span class="cg-name">AI 크롤러 · 발견</span>
+              <span class="cg-meta mono">4항목 · 25점</span>
+              <span class="cg-toggle" aria-hidden="true"></span>
+            </summary>
+            <ul class="ck-rows">
+              <li><span class="ck-row-label"><b>robots.txt AI 크롤러 정책</b><small>GPTBot · OAI-SearchBot · PerplexityBot · ClaudeBot · Google-Extended 5종 허용/차단</small></span><span class="ck-pts mono">10점</span></li>
+              <li><span class="ck-row-label"><b>llms.txt</b><small>병원명·주소·진료과·의료진·FAQ 요약 (Markdown)</small></span><span class="ck-pts mono">9점</span></li>
+              <li><span class="ck-row-label"><b>llms-full.txt <em>(선택)</em></b><small>상세 안내·FAQ 전체 본문</small></span><span class="ck-pts mono">2점</span></li>
+              <li><span class="ck-row-label"><b>sitemap.xml</b><small>XML 사이트맵 생성 · robots.txt에 Sitemap 선언</small></span><span class="ck-pts mono">4점</span></li>
+            </ul>
+          </details>
+
+          <details class="ck-group">
+            <summary>
+              <span class="cg-code mono">C</span>
+              <span class="cg-name">구조화 데이터</span>
+              <span class="cg-meta mono">3항목 · 25점</span>
+              <span class="cg-toggle" aria-hidden="true"></span>
+            </summary>
+            <ul class="ck-rows">
+              <li><span class="ck-row-label"><b>MedicalClinic / Dentist · Physician</b><small>병원 8점 + 의료진 5점 — name·address·telephone·medicalSpecialty</small></span><span class="ck-pts mono">13점</span></li>
+              <li><span class="ck-row-label"><b>FAQPage JSON-LD</b><small>원장 검수 FAQ 6~12문항</small></span><span class="ck-pts mono">6점</span></li>
+              <li><span class="ck-row-label"><b>LocalBusiness · Organization/WebSite</b><small>주소·전화·영업시간·좌표 + @id·url·name</small></span><span class="ck-pts mono">6점</span></li>
+            </ul>
+          </details>
+
+          <details class="ck-group">
+            <summary>
+              <span class="cg-code mono">D</span>
+              <span class="cg-name">콘텐츠 · 답변 준비</span>
+              <span class="cg-meta mono">1항목 · 20점</span>
+              <span class="cg-toggle" aria-hidden="true"></span>
+            </summary>
+            <ul class="ck-rows">
+              <li>
+                <span class="ck-row-label">
+                  <b>콘텐츠 구조 · 답변 준비</b>
+                  <small>아래 6개 신호를 합산해 20점</small>
+                  <span class="ck-sub">
+                    <span>H1 <b>4</b></span>
+                    <span>H2/H3 <b>3</b></span>
+                    <span>질문형 제목 <b>5</b></span>
+                    <span>FAQ 섹션 <b>3</b></span>
+                    <span>날짜 신호 <b>2</b></span>
+                    <span>이미지 alt <b>3</b></span>
+                  </span>
+                </span>
+                <span class="ck-pts mono">20점</span>
+              </li>
+            </ul>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================ Process -->
+    <section class="section process" id="process">
+      <div class="container">
+        <div class="sec-head ledger">
+          <div>
+            <h2>진단부터 리포트까지, 네 단계</h2>
+          </div>
+          <p class="sh-side">첫 주에는 기술 기반, 이후 매주 정보성 콘텐츠와 외부 출처, 매월 인용률 리포트가 순환합니다.</p>
+        </div>
+
+        <ol class="process-grid">
+          <li class="pg-step">
+            <div class="pg-top"><span class="pg-no mono">01</span><span class="pg-when mono">D+0 · 무료</span></div>
+            <h3>무료 1장 진단</h3>
+            <p>
+              병원 홈페이지 URL 하나로 robots.txt·llms.txt·JSON-LD·메타데이터·제목 구조를 자동 점검하고,
+              현재 상태와 개선 우선순위를 1페이지 리포트로 정리합니다.
+            </p>
+            <div class="pg-out"><span class="mono">산출물</span><b>1페이지 진단 리포트</b></div>
+          </li>
+          <li class="pg-step">
+            <div class="pg-top"><span class="pg-no mono">02</span><span class="pg-when mono">1주 차</span></div>
+            <h3>기술 세팅</h3>
+            <p>
+              JSON-LD 스키마(MedicalClinic·Physician·FAQPage 등), llms.txt, robots.txt AI 크롤러 정책,
+              canonical·meta·sitemap, 질문형 FAQ 구조를 병원 홈페이지 담당자와 함께 적용합니다.
+            </p>
+            <div class="pg-out"><span class="mono">산출물</span><b>기술 세팅 체크리스트 · 코드 스니펫</b></div>
+          </li>
+          <li class="pg-step">
+            <div class="pg-top"><span class="pg-no mono">03</span><span class="pg-when mono">매주</span></div>
+            <h3>주간 정보성 콘텐츠 · 외부 출처</h3>
+            <p>
+              원장님 검수를 거친 사실 정보 콘텐츠를 병원 계정으로 게시하고,
+              공개 디렉토리·프로필의 병원 정보 정합성을 점검해 불일치를 정리합니다.
+            </p>
+            <div class="pg-out"><span class="mono">산출물</span><b>주간 콘텐츠 초안 · 정합성 점검표</b></div>
+          </li>
+          <li class="pg-step">
+            <div class="pg-top"><span class="pg-no mono">04</span><span class="pg-when mono">매월</span></div>
+            <h3>월간 인용률 리포트</h3>
+            <p>
+              4개 AI 플랫폼에 표준 질의 세트를 반복 측정해 브랜드 언급·인용 출처 유형의 변화를
+              리포트하고, 다음 달 30일 개선 플랜을 제안합니다.
+            </p>
+            <div class="pg-out"><span class="mono">산출물</span><b>월간 GEO/AEO 리포트</b></div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============================================================ Compliance -->
+    <section class="section compliance" id="compliance">
+      <div class="container">
+        <div class="sec-head split on-dark">
+          <div class="sh-main">
+            <h2>병원 광고, 의료법 제56조·제57조를<br>먼저 생각합니다</h2>
+          </div>
+          <p class="sh-side">
+            병의원 마케팅은 일반 상품 광고와 다릅니다. 클리닉GEO는 “AI 추천 1위 보장” 같은 문구를
+            쓰지 않고, 병원이 통제할 수 있는 기술·정보 구조만 다룹니다.
+          </p>
+        </div>
+
+        <div class="compliance-grid">
+          <ul class="comp-list">
+            <li>
+              <span class="ck-mark" aria-hidden="true">✓</span>
+              <div><strong>광고는 병원(의료인) 명의로만</strong><span>의료법 제56조 제1항에 따라 비의료인은 의료광고를 할 수 없습니다. 모든 콘텐츠는 병원 계정으로 게시하고 원장님 승인 후 진행합니다.</span></div>
+            </li>
+            <li>
+              <span class="ck-mark" aria-hidden="true">✓</span>
+              <div><strong>치료 효과·경험담·보장 표현 배제</strong><span>치료경험담, “반드시 효과”, “100% 보장”, “1위 보장” 같은 표현을 쓰지 않습니다.</span></div>
+            </li>
+            <li>
+              <span class="ck-mark" aria-hidden="true">✓</span>
+              <div><strong>타 기관 비교·비방 없음</strong><span>다른 의료기관과 비교하거나 비방하는 내용을 만들지 않습니다. 경쟁 분석은 공개 인용 현황 모니터링에 한정합니다.</span></div>
+            </li>
+            <li>
+              <span class="ck-mark" aria-hidden="true">✓</span>
+              <div><strong>인증·추천·보증 표현 미사용</strong><span>“AI가 인증”, “전문가 추천” 등 인증·보증·추천으로 오인될 표현을 사용하지 않습니다.</span></div>
+            </li>
+            <li>
+              <span class="ck-mark" aria-hidden="true">✓</span>
+              <div><strong>사전심의 대상 매체는 심의 후 게시</strong><span>의료법 제57조 및 시행령 제24조의 사전심의 대상 매체에 해당하는 경우 병원 측 심의를 거친 내용만 게시합니다.</span></div>
+            </li>
+            <li>
+              <span class="ck-mark" aria-hidden="true">✓</span>
+              <div><strong>환자 후기·사진 수집 없음</strong><span>환자 경험담, 후기, 시술 전후 사진은 수집·가공·광고에 활용하지 않습니다.</span></div>
+            </li>
+          </ul>
+
+          <aside class="law-aside">
+            <span class="law-kicker mono">꼭 확인해 주세요</span>
+            <h3>저희가 하지 않는 말</h3>
+            <p>클리닉GEO는 “AI 검색 노출”을 보장하지 않습니다. 각 AI 플랫폼의 답변 생성 방식은 외부에서 통제할 수 없기 때문입니다.</p>
+            <blockquote class="law-quote">
+              클리닉GEO는 <b>의료광고 대행사가 아닌 기술 최적화·모니터링 서비스</b>입니다.
+              정확한 진료 정보의 구조화, AI 크롤러 접근 정책, 정보성 콘텐츠의 원장 검수,
+              객관적 인용률 측정만 수행합니다.
+            </blockquote>
+            <ul class="no-list">
+              <li><span class="x-mark" aria-hidden="true">✕</span>“AI 추천 1위 보장”</li>
+              <li><span class="x-mark" aria-hidden="true">✕</span>“환자 유입 100% 보장”</li>
+              <li><span class="x-mark" aria-hidden="true">✕</span>만들어 낸 후기·가짜 리뷰</li>
+              <li><span class="x-mark" aria-hidden="true">✕</span>타 병원과의 비교·비방 콘텐츠</li>
+              <li><span class="x-mark" aria-hidden="true">✕</span>과장된 치료 효과·부작용 누락</li>
+            </ul>
+            <div class="law-foot">
+              본 페이지의 법령 설명은 일반적 정보이며 법률 자문이 아닙니다. 실제 게시 전에는 병원 측과
+              사전심의 여부 및 최신 의료법 규정을 함께 확인합니다.
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================ Pricing -->
+    <section class="section pricing" id="pricing">
+      <div class="container">
+        <div class="sec-head ledger">
+          <div>
+            <h2>투명한 제안가, 숨은 비용 없음</h2>
+          </div>
+          <p class="sh-side">
+            초기 세팅은 1회, 이후 월정액으로 운영합니다. 아래 금액은 <strong>제안가이며 병원 규모·지점·시술 수에 따라 협의 가능</strong>합니다. (부가세 별도)
+          </p>
+        </div>
+
+        <ol class="price-ledger">
+          <li class="price-row">
+            <div class="pr-name">
+              <div class="pr-title">무료 1장 진단 <span class="pr-tag mono">FREE</span></div>
+              <p class="pr-desc">병원 홈페이지 URL 하나로 현재 준비 상태를 확인합니다.</p>
+            </div>
+            <ul class="pr-feats">
+              <li>1페이지 기술 진단 리포트</li>
+              <li>robots.txt · llms.txt · JSON-LD 체크</li>
+              <li>30일 개선 우선순위 요약</li>
+              <li class="off">실제 적용·콘텐츠 제작은 제외</li>
+            </ul>
+            <div class="pr-buy">
+              <div class="pr-amount"><span class="num">0</span><span class="unit">원</span></div>
+              <span class="pr-sub mono">조건 없음 · 1회 제공</span>
+              <a class="btn btn-ghost btn-sm" href="#contact">무료 진단 신청</a>
+            </div>
+          </li>
+
+          <li class="price-row">
+            <div class="pr-name">
+              <div class="pr-title">초기 세팅 <span class="pr-tag mono">ONE-TIME</span></div>
+              <p class="pr-desc">AI가 읽기 좋은 기술·구조 기반을 한 번에 세팅합니다.</p>
+            </div>
+            <ul class="pr-feats">
+              <li>MedicalClinic/Dentist · Physician · FAQPage JSON-LD</li>
+              <li>llms.txt · robots.txt AI 크롤러 정책</li>
+              <li>title · meta · canonical · OG · sitemap 정리</li>
+              <li>질문형 FAQ 구조 설계 및 기준선(baseline) 측정</li>
+              <li>홈페이지 담당자 적용 가이드 · 코드 스니펫</li>
+            </ul>
+            <div class="pr-buy">
+              <div class="pr-amount"><span class="num">150</span><span class="unit">만 원</span></div>
+              <span class="pr-sub mono">1회 · 세팅 완료 후 잔금</span>
+              <a class="btn btn-ghost btn-sm" href="#contact">무료 진단 후 견적 받기</a>
+            </div>
+          </li>
+
+          <li class="price-row featured">
+            <div class="pr-name">
+              <span class="pr-flag mono">프로 플랜</span>
+              <div class="pr-title">월정액 운영 <span class="pr-tag mono">MONTHLY</span></div>
+              <p class="pr-desc">라이트 99만 원 / 프로 180만 원. 콘텐츠·외부 출처·인용률 리포트를 매달 운영합니다.</p>
+            </div>
+            <ul class="pr-feats">
+              <li><b>라이트 (월 99만)</b> 주간 콘텐츠 월 4건 · 질의 20개 추적 · 월간 기본 리포트</li>
+              <li><b>프로 (월 180만)</b> 주간 콘텐츠 월 8건 + FAQ 2건 · 질의 40개 · 외부 출처 점검 · 격주 비대면 미팅</li>
+              <li>모든 콘텐츠 원장님 승인 후 병원 계정 게시</li>
+              <li>JSON-LD · llms.txt 유지보수 · 의료법 관점 월간 점검</li>
+            </ul>
+            <div class="pr-buy">
+              <div class="pr-amount"><span class="num">99</span><span class="unit">만 원~/월</span></div>
+              <span class="pr-sub mono">라이트 99 · 프로 180 (부가세 별도)</span>
+              <a class="btn btn-primary btn-sm" href="#contact">프로 상담 신청</a>
+            </div>
+          </li>
+        </ol>
+
+        <div class="price-table-wrap">
+          <div class="price-table-head">
+            <h3>라이트 · 프로 포함 범위 비교</h3>
+            <span class="mono">모든 금액 제안가 · 부가세 별도 · 지점 추가 시 협의</span>
+          </div>
+          <div class="table-scroll">
+            <table class="compare-table">
+              <thead>
+                <tr>
+                  <th scope="col">항목</th>
+                  <th scope="col">라이트 <span class="mono">월 99만 원</span></th>
+                  <th scope="col">프로 <span class="mono">월 180만 원</span></th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">주간 정보성 콘텐츠 (원장 검수 후 병원 계정 게시)</th>
+                  <td>월 4건</td>
+                  <td>월 8건 + 시술·진료별 FAQ 2건</td>
+                </tr>
+                <tr>
+                  <th scope="row">기술 모니터링 · JSON-LD/llms.txt 유지보수</th>
+                  <td>월 1회 점검</td>
+                  <td>월 2회 점검 · 수정 반영</td>
+                </tr>
+                <tr>
+                  <th scope="row">AI 인용률 측정 질의 세트</th>
+                  <td>표준 질의 20개</td>
+                  <td>표준 질의 40개 (지역·시술 확장)</td>
+                </tr>
+                <tr>
+                  <th scope="row">측정 플랫폼</th>
+                  <td>4개 (ChatGPT · Perplexity · Google AI Overview · 네이버 AI 검색)</td>
+                  <td>4개 + 월 1회 상세 로그</td>
+                </tr>
+                <tr>
+                  <th scope="row">외부 출처·프로필 정합성 점검</th>
+                  <td>기본 점검표 제공</td>
+                  <td>불일치 목록 정리 · 수정 요청 가이드</td>
+                </tr>
+                <tr>
+                  <th scope="row">월간 리포트</th>
+                  <td>기본 리포트 (요약 + 30일 액션)</td>
+                  <td>심층 리포트 (인용 출처 유형 · 추세 분석)</td>
+                </tr>
+                <tr>
+                  <th scope="row">미팅 · 응답 시간</th>
+                  <td>월 1회 비대면 · 48시간 내 응답</td>
+                  <td>격주 비대면 · 24시간 내 응답</td>
+                </tr>
+                <tr>
+                  <th scope="row">지점 추가</th>
+                  <td>지점당 +40만 원/월 (협의)</td>
+                  <td>지점당 +60만 원/월 (협의)</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <p class="price-footnote">
+          ※ 초기 세팅 150만 원은 병원당 1회 기준입니다. 초기 세팅 산출물(JSON-LD·llms.txt·robots.txt·메타데이터)은 병원 소유로 이관됩니다.
+          라이트·프로 요금은 제안가이며 병원 규모, 지점 수, 시술·진료과 수, 콘텐츠 양에 따라 협의할 수 있습니다. AI 검색 노출·환자 유입을 보장하지 않습니다.
+        </p>
+      </div>
+    </section>
+
+    <!-- ============================================================ FAQ -->
+    <section class="section faq" id="faq">
+      <div class="container faq-layout">
+        <div class="faq-intro">
+          <h2>병원장님이<br>가장 먼저 묻는 것들</h2>
+          <p>
+            궁금한 점이 더 있으면 무료 진단 신청 시 함께 적어 주세요.
+            영업 전화 없이 이메일로만 답변드립니다.
+          </p>
+          <div class="faq-cta">
+            <a class="btn btn-primary btn-sm" href="#contact">무료 진단 신청하기</a>
+            <a class="text-link" href="./sample-report/index.html">샘플 리포트 보기</a>
+          </div>
+        </div>
+
+        <div class="faq-list" id="faq-list">
+          <div class="faq-item open">
+            <button class="faq-q" type="button" aria-expanded="true" aria-controls="faq-a1" id="faq-q1">
+              <span class="faq-q-text"><span class="q-mark mono">Q.</span>AI 검색 노출이나 환자 유입을 100% 보장하나요?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-a" id="faq-a1" role="region" aria-labelledby="faq-q1">
+              <div class="faq-a-inner">
+                <strong>아니요, 보장하지 않습니다.</strong> 각 AI 플랫폼의 답변 생성 방식은 외부에서 통제할 수 없습니다.
+                클리닉GEO는 병원이 통제할 수 있는 정확한 진료 정보 구조(JSON-LD, llms.txt, FAQ, 메타데이터, 외부 프로필 정합성)를
+                최적화하고, 4개 플랫폼의 인용 여부를 같은 질의 세트로 반복 측정해 투명하게 리포트합니다.
+                “1위 보장”, “유입 100% 보장” 같은 문구는 사용하지 않습니다.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-a2" id="faq-q2">
+              <span class="faq-q-text"><span class="q-mark mono">Q.</span>의료법 제56조 의료광고 규정에 걸리지 않나요?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-a" id="faq-a2" role="region" aria-labelledby="faq-q2">
+              <div class="faq-a-inner">
+                클리닉GEO는 의료광고 대행이 아닌 <strong>기술 최적화·모니터링 서비스</strong>입니다.
+                모든 콘텐츠는 병원(의료인) 명의로 게시하고 원장님의 승인을 거치며, 치료 효과 보장·환자 경험담·타 기관 비교·
+                인증·추천·과장 표현을 사용하지 않습니다. 의료법 제56조, 제57조와 의료법 시행령 제23조의 금지 기준을 준수하고,
+                사전심의 대상 매체에 해당하는 경우 병원 측 심의를 거친 내용만 게시합니다.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-a3" id="faq-q3">
+              <span class="faq-q-text"><span class="q-mark mono">Q.</span>기존 블로그 대행사와 무엇이 다른가요?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-a" id="faq-a3" role="region" aria-labelledby="faq-q3">
+              <div class="faq-a-inner">
+                기존 블로그 대행은 검색 상위 노출을 위한 글 발행에 중심이 있습니다.
+                클리닉GEO는 AI가 답변에 인용할 수 있는 <strong>구조화 데이터(MedicalClinic·Dentist·Physician·FAQPage JSON-LD),
+                llms.txt, robots.txt AI 크롤러 정책, 질문형 콘텐츠, 공개 출처·프로필 정합성</strong>을 정리하고
+                4개 AI 플랫폼의 인용률을 월 단위로 측정합니다. 블로그 대행과 병행해도 충돌하지 않습니다.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-a4" id="faq-q4">
+              <span class="faq-q-text"><span class="q-mark mono">Q.</span>어떤 병원에 적합한가요?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-a" id="faq-a4" role="region" aria-labelledby="faq-q4">
+              <div class="faq-a-inner">
+                <strong>성형외과·피부과·치과</strong> 중 홈페이지가 있고, 진료 정보·시술 안내·의료진 정보를 정확하게 정리해
+                AI 검색에서의 인용 여부를 측정하고 싶은 의원에 적합합니다. 홈페이지가 없거나 리뉴얼이 필요하면 별도 협의합니다.
+                지점이 여러 곳이면 지점별 구조화 데이터 정합성이 특히 중요합니다.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-a5" id="faq-q5">
+              <span class="faq-q-text"><span class="q-mark mono">Q.</span>환자 후기나 체험담을 활용하나요?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-a" id="faq-a5" role="region" aria-labelledby="faq-q5">
+              <div class="faq-a-inner">
+                <strong>아니요.</strong> 환자 경험담·후기·시술 전후 사진은 수집하거나 광고에 활용하지 않습니다.
+                의료법 제56조 제2항 제2호(치료경험담 등 치료 효과 오인 우려 광고 금지)를 고려해
+                사실 정보와 공식 진료 안내만 다룹니다.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-a6" id="faq-q6">
+              <span class="faq-q-text"><span class="q-mark mono">Q.</span>결과는 언제부터 확인할 수 있나요?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-a" id="faq-a6" role="region" aria-labelledby="faq-q6">
+              <div class="faq-a-inner">
+                기술 세팅(JSON-LD, llms.txt, robots.txt, 메타데이터)은 반영에 <strong>1~2주</strong>가 걸리며,
+                AI 검색 인용률 변화는 보통 <strong>4~8주 이상의 추세</strong>로 관찰합니다.
+                인용 여부와 시점은 각 AI 플랫폼에 따라 달라지므로 보장하지 않습니다.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-a7" id="faq-q7">
+              <span class="faq-q-text"><span class="q-mark mono">Q.</span>초기 세팅만 진행하고 해지할 수 있나요?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-a" id="faq-a7" role="region" aria-labelledby="faq-q7">
+              <div class="faq-a-inner">
+                계약 기간과 해지 조건은 상담 시 협의합니다. 초기 세팅으로 만든 JSON-LD, llms.txt, robots.txt,
+                메타데이터 등 <strong>산출물은 병원 소유로 이관</strong>되며, 이후 병원 담당자 또는 다른 대행사가 이어서 관리할 수 있습니다.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-a8" id="faq-q8">
+              <span class="faq-q-text"><span class="q-mark mono">Q.</span>가격은 협의할 수 있나요?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-a" id="faq-a8" role="region" aria-labelledby="faq-q8">
+              <div class="faq-a-inner">
+                표시된 금액은 <strong>제안가이며 부가세 별도</strong>입니다. 지점 수, 시술·진료과 수, 월 콘텐츠 양,
+                외부 출처 범위에 따라 조정 가능합니다. 무료 1장 진단은 조건 없이 제공합니다.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================ Contact -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="sec-head split">
+          <div class="sh-main">
+            <h2>URL 하나면 충분합니다</h2>
+          </div>
+          <p class="sh-side">
+            아래 내용을 적으시면 <strong>1페이지 진단 리포트</strong>를 받아보실 수 있습니다.
+            이 페이지는 MVP 시연용으로, 서버로 자동 전송되지 않습니다. 요약을 복사해 이메일로 보내주세요.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <form class="form-card" id="diagnosis-form" novalidate>
+            <div class="form-head">
+              <div class="form-title">
+                <h3>무료 진단 요청서</h3>
+                <span class="form-badge mono">서버 전송 없음</span>
+              </div>
+              <button class="form-reset" type="reset" id="form-reset">입력 초기화</button>
+            </div>
+
+            <ol class="stepper" aria-label="입력 단계">
+              <li class="st-item is-active" data-step-ind="1"><span class="st-no mono">01</span><span class="st-label">병원 정보</span></li>
+              <li class="st-item" data-step-ind="2"><span class="st-no mono">02</span><span class="st-label">담당자 · 연락처</span></li>
+              <li class="st-item" data-step-ind="3"><span class="st-no mono">03</span><span class="st-label">요청 요약</span></li>
+            </ol>
+
+            <!-- Step 1 -->
+            <fieldset class="form-step" id="form-step-1" data-step="1">
+              <legend class="sr-only">1단계 · 병원 정보</legend>
+
+              <div class="field">
+                <label for="clinic-name">병원명 <span class="req">*</span></label>
+                <input id="clinic-name" name="clinic-name" type="text" placeholder="예: 강남 OO피부과의원" autocomplete="organization" required>
+                <span class="field-hint">홈페이지에 표기된 정식 명칭을 적어 주세요.</span>
+                <span class="error-msg">병원명을 입력해 주세요.</span>
+              </div>
+
+              <div class="fg-2">
+                <div class="field">
+                  <label for="specialty">진료과 <span class="req">*</span></label>
+                  <select id="specialty" name="specialty" required>
+                    <option value="">선택해 주세요</option>
+                    <option value="성형외과">성형외과</option>
+                    <option value="피부과">피부과</option>
+                    <option value="치과">치과</option>
+                    <option value="기타">기타</option>
+                  </select>
+                  <span class="error-msg">진료과를 선택해 주세요.</span>
+                </div>
+
+                <div class="field">
+                  <label for="branches">지점 수 <span class="opt">(선택)</span></label>
+                  <select id="branches" name="branches">
+                    <option value="1곳">1곳</option>
+                    <option value="2곳">2곳</option>
+                    <option value="3곳">3곳</option>
+                    <option value="4곳 이상">4곳 이상</option>
+                  </select>
+                  <span class="error-msg">지점 수를 선택해 주세요.</span>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="clinic-url">병원 홈페이지 URL <span class="req">*</span></label>
+                <input id="clinic-url" name="clinic-url" type="text" placeholder="https://www.example-clinic.kr" autocomplete="url" inputmode="url" required aria-describedby="url-hint">
+                <span class="field-hint" id="url-hint">주소만 적어도 됩니다 — https:// 를 붙여 진단합니다.</span>
+                <span class="error-msg">홈페이지 주소를 입력해 주세요. (예: https://example.kr 또는 www.example.kr)</span>
+              </div>
+
+              <div class="field">
+                <label for="interest">관심 서비스</label>
+                <select id="interest" name="interest">
+                  <option value="무료 1장 진단만">무료 1장 진단만</option>
+                  <option value="라이트 (월 99만 원)">라이트 (월 99만 원)</option>
+                  <option value="프로 (월 180만 원)">프로 (월 180만 원)</option>
+                  <option value="아직 미정">아직 미정</option>
+                </select>
+                <span class="error-msg">관심 서비스를 선택해 주세요.</span>
+              </div>
+
+              <div class="step-actions">
+                <p class="step-hint"><span class="req">*</span> 표시는 필수 항목입니다. 입력 내용은 이 브라우저 안에서만 처리됩니다.</p>
+                <button class="btn btn-primary" type="button" id="step1-next">
+                  다음 · 담당자 정보 입력
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                </button>
+              </div>
+            </fieldset>
+
+            <!-- Step 2 -->
+            <fieldset class="form-step" id="form-step-2" data-step="2" hidden>
+              <legend class="sr-only">2단계 · 담당자 및 연락처</legend>
+
+              <div class="fg-2">
+                <div class="field">
+                  <label for="contact-name">담당자명 <span class="req">*</span></label>
+                  <input id="contact-name" name="contact-name" type="text" placeholder="예: 김원장 / 이실장" autocomplete="name" required>
+                  <span class="error-msg">담당자명을 입력해 주세요.</span>
+                </div>
+
+                <div class="field">
+                  <label for="contact-phone">연락처 <span class="opt">(선택)</span></label>
+                  <input id="contact-phone" name="contact-phone" type="tel" placeholder="010-0000-0000" autocomplete="tel" inputmode="tel">
+                  <span class="error-msg">연락처 형식을 확인해 주세요.</span>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="contact-email">이메일 <span class="req">*</span></label>
+                <input id="contact-email" name="contact-email" type="email" placeholder="name@clinic.kr" autocomplete="email" inputmode="email" required>
+                <span class="field-hint">진단 리포트 회신에만 사용합니다. 영업 전화·문자는 보내지 않습니다.</span>
+                <span class="error-msg">올바른 이메일 형식을 입력해 주세요.</span>
+              </div>
+
+              <div class="field">
+                <label for="message">하고 싶은 말 <span class="opt">(선택)</span></label>
+                <textarea id="message" name="message" placeholder="예: 여드름 흉터·토닝 상담 관련 AI 검색 노출이 궁금합니다. 현재 블로그 대행사를 이용 중입니다."></textarea>
+                <span class="error-msg">내용을 확인해 주세요.</span>
+              </div>
+
+              <label class="consent" id="consent-wrap">
+                <input id="consent" name="consent" type="checkbox" required>
+                <span>
+                  <b>[필수] 개인정보 수집·이용 동의</b> — 수집 항목: 병원명, 담당자명, 이메일, 연락처(선택), 홈페이지 URL, 문의 내용.
+                  수집·이용 목적: 무료 진단 리포트 작성·회신 및 상담. 보유 기간: 수집일로부터 3개월 후 파기.
+                  동의를 거부할 수 있으나, 이 경우 무료 진단 요청이 제한됩니다.
+                </span>
+              </label>
+
+              <div class="step-actions">
+                <button class="btn btn-ghost" type="button" id="step2-prev">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg>
+                  이전 단계
+                </button>
+                <button class="btn btn-primary" type="submit">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v14H4z"/><path d="m4 8 8 5 8-5"/></svg>
+                  요청 요약 만들기
+                </button>
+              </div>
+
+              <p class="form-disclaimer">
+                이 MVP 페이지는 브라우저에서만 동작하며 어디로도 자동 전송하지 않습니다. 요청 요약을 복사해
+                <b>wjdtpgns2025@gmail.com</b>로 보내주시면 1영업일 내 회신드립니다.
+              </p>
+            </fieldset>
+
+            <div class="form-result" id="form-result" role="status" aria-live="polite">
+              <div class="form-result-head">
+                <span class="fr-check" aria-hidden="true">✓</span>
+                요청 요약 초안이 준비되었습니다
+              </div>
+              <p class="fr-desc">이 요약은 <b>전송 전 초안</b>입니다. 이 페이지는 서버로 보내지 않으니, 아래 요약을 복사해 메일로 보내주세요.</p>
+              <pre class="result-pre" id="result-text"></pre>
+              <div class="result-actions">
+                <button class="btn btn-primary btn-sm" type="button" id="copy-result">요약 복사</button>
+                <a class="btn btn-ghost btn-sm" id="mailto-link" href="mailto:wjdtpgns2025@gmail.com">메일 앱으로 열기 (초안)</a>
+              </div>
+              <p class="result-note" id="copy-feedback" aria-live="polite">수신 이메일: wjdtpgns2025@gmail.com</p>
+            </div>
+          </form>
+
+          <aside class="contact-side">
+            <div class="side-card dark">
+              <span class="side-kicker mono">SAMPLE REPORT</span>
+              <h3>샘플 리포트를 먼저<br>확인해 보세요</h3>
+              <p>가상의 병원을 대상으로 만든 1~2페이지 샘플 진단 리포트에서 점수 구성, 기술 체크리스트, 30일 액션 플랜을 미리 볼 수 있습니다.</p>
+              <a class="text-link on-dark" href="./sample-report/index.html">샘플 리포트 미리보기</a>
+            </div>
+
+            <div class="side-card">
+              <h4><span class="mono">01</span> 진행 순서</h4>
+              <ol class="side-list">
+                <li><b>요청서 보내기</b><span>요약을 복사해 이메일로 보내주세요.</span></li>
+                <li><b>자동 진단 (D+1)</b><span>홈페이지 공개 신호를 점검해 1페이지 리포트를 만듭니다.</span></li>
+                <li><b>리포트 회신</b><span>PDF 1장으로 결과와 개선 우선순위를 보내드립니다.</span></li>
+              </ol>
+            </div>
+
+            <div class="side-card">
+              <h4><span class="mono">02</span> 이런 정보는 받지 않습니다</h4>
+              <ul class="mini-list">
+                <li><span class="x-mark" aria-hidden="true">✕</span>환자 개인정보 · 진료기록</li>
+                <li><span class="x-mark" aria-hidden="true">✕</span>환자 후기 · 시술 전후 사진</li>
+                <li><span class="x-mark" aria-hidden="true">✕</span>홈페이지 관리자 비밀번호</li>
+              </ul>
+              <p class="side-note">공개된 홈페이지와 공개 정보만으로 진단합니다. 홈페이지 수정 권한은 병원 담당자가 직접 보유합니다.</p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================ Final CTA -->
+    <section class="cta-band" id="cta-band">
+      <div class="container cta-inner">
+        <div class="cta-copy">
+          <span class="mono cta-kicker">FREE DIAGNOSIS · 1 PAGE</span>
+          <h2>우리 병원은 AI에게<br>어떻게 읽히고 있을까요?</h2>
+        </div>
+        <div class="cta-side">
+          <p>URL 하나로 지금 상태를 확인해 보세요. 1페이지 진단은 무료이며, 보장 문구 없이 사실만 정리해 드립니다.</p>
+          <div class="cta-actions">
+            <a class="btn btn-primary" href="#contact">무료 진단 신청</a>
+            <a class="text-link" href="./sample-report/index.html">샘플 리포트 보기</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================================================ Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand" href="#top" aria-label="클리닉GEO 홈">
+            <span class="brand-mark" aria-hidden="true">G</span>
+            <span class="brand-name">클리닉GEO</span>
+            <small class="brand-tag mono">BETA</small>
+          </a>
+          <p>
+            성형외과·피부과·치과 병의원 전용 AI 검색(GEO/AEO) 노출 관리 서비스.
+            정확한 진료 정보의 구조화, 기술 최적화, 객관적 인용률 모니터링만 제공합니다.
+          </p>
+        </div>
+        <div class="footer-links">
+          <div class="footer-col">
+            <h4 class="mono">바로가기</h4>
+            <a href="#problem">왜 필요한가</a>
+            <a href="#service">포함 서비스</a>
+            <a href="#specialties">진료과목별 적용</a>
+            <a href="#checklist">진단 항목</a>
+            <a href="#pricing">요금</a>
+          </div>
+          <div class="footer-col">
+            <h4 class="mono">자료</h4>
+            <a href="./sample-report/index.html">샘플 진단 리포트</a>
+            <a href="#faq">자주 묻는 질문</a>
+            <a href="#compliance">의료법 컴플라이언스</a>
+          </div>
+          <div class="footer-col">
+            <h4 class="mono">연락</h4>
+            <span>wjdtpgns2025@gmail.com</span>
+            <span>평일 10:00–18:00 · 이메일 회신</span>
+            <span>영업 전화 없음</span>
+          </div>
+        </div>
+      </div>
+      <div class="footer-wordmark" aria-hidden="true">CLINIC GEO</div>
+      <div class="footer-bottom">
+        <span class="mono">© 2026 클리닉GEO. All rights reserved.</span>
+        <span class="disc">
+          본 페이지는 사업 검증용 MVP 데모이며, 샘플 리포트의 병원명과 수치는 가상의 예시 데이터입니다.
+          클리닉GEO는 의료광고 대행사가 아니며 AI 검색 노출·환자 유입을 보장하지 않습니다.
+          의료법 제56조·제57조 및 시행령 제23조·제24조 기준을 준수합니다.
+        </span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================================================ Sticky CTA -->
+  <div class="sticky-cta" id="sticky-cta" aria-label="무료 진단 바로가기">
+    <div class="container sticky-inner">
+      <p class="sticky-text"><strong>무료 1장 진단</strong><span>홈페이지 URL 하나면 지금 상태를 확인할 수 있습니다.</span></p>
+      <div class="sticky-actions">
+        <a class="text-link sticky-link" href="./sample-report/index.html">샘플 리포트</a>
+        <a class="btn btn-primary btn-sm" href="#contact">
+          무료 진단 신청
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
