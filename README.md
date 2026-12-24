@@ -7,6 +7,7 @@
 - 랜딩: https://clinic-geo.vercel.app/
 - 샘플 리포트: https://clinic-geo.vercel.app/sample-report/
 - 문의: wjdtpgns2025@gmail.com
+- 운영: 테란디오(Terrandio) · 대표 정세훈 · 사업자등록번호 298-13-03109
 
 ## 구성
 
