@@ -764,6 +764,58 @@
       </div>
     </section>
 
+    <!-- ============================================================ Reputation -->
+    <section class="section reputation" id="reputation">
+      <div class="container">
+        <div class="sec-head ledger">
+          <div>
+            <h2>평판 감지<br>공개된 언급부터 먼저 봅니다</h2>
+          </div>
+          <p class="sh-side">
+            AI 검색은 병원 공식 홈페이지만 보지 않습니다. 검색에 공개된 블로그·카페글·지식iN을 함께 참고합니다.
+            정확한 정보를 정리하는 일과, 사실과 다른 언급을 빨리 찾는 일은 같은 문제의 두 면입니다.
+          </p>
+        </div>
+
+        <ol class="service-ledger reputation-ledger">
+          <li class="sl-row">
+            <span class="sl-no mono">01</span>
+            <div class="sl-main">
+              <span class="sl-kicker mono">OPEN CHANNELS</span>
+              <h3>공개 채널 주기 점검</h3>
+              <p>병원명·시술명에 부작용·가격·후기·진료시간 같은 조합을 더해, 검색에 공개된 언급을 정해진 주기로 확인합니다.</p>
+            </div>
+            <ul class="sl-items">
+              <li>네이버 검색 공개 API 기준 — 블로그 · 공개 카페글 · 지식iN · 뉴스 · 웹문서</li>
+              <li>키워드 15개 · 주 1회 점검 (확장 옵션: 키워드 25개 · 주 2회)</li>
+              <li>포함: 공개 글의 제목·링크·요약 / 제외: 가입·등업이 필요한 비공개 카페, 앱 내부 리뷰</li>
+            </ul>
+          </li>
+
+          <li class="sl-row">
+            <span class="sl-no mono">02</span>
+            <div class="sl-main">
+              <span class="sl-kicker mono">ALERT · RESPONSE</span>
+              <h3>위험도 분류 · 알림 · 대응 가이드</h3>
+              <p>자동 분류를 사람이 한 번 더 확인해 병원이 먼저 볼 것만 추립니다. 게시와 요청은 병원이 직접 합니다.</p>
+            </div>
+            <ul class="sl-items">
+              <li>위험도: 낮음 · 보통 · 긴급 / 유형: 사실 오류 · 부작용·의료사고 언급 · 가격·비방 · AI 인용 리스크</li>
+              <li>긴급은 같은 날 이메일·카톡, 보통은 주간 요약, 낮음은 월간 리포트로 안내</li>
+              <li>대응 가이드 초안: 사실 확인 체크리스트 · 공식 FAQ 보강 초안 · 플랫폼 게시중단 요청 절차 안내</li>
+              <li>제외: 게시물 삭제 대행 · 댓글 작업 · 허위 후기 · 24시간 실시간 감시</li>
+            </ul>
+          </li>
+        </ol>
+
+        <p class="price-footnote reputation-note">
+          ※ 평판 감지는 일반에 공개된 채널을 정해진 주기로 확인해 위험 신호를 알려드리는 조기 감지·알림 서비스입니다.
+          가입·등업이 필요한 비공개 맘카페는 수집하지 않으며, 게시물의 삭제·차단과 AI 인용·노출을 보장하지 않습니다.
+          자동 분류는 검토 초안이며 사실 판정이 아닙니다.
+        </p>
+      </div>
+    </section>
+
     <!-- ============================================================ Pricing -->
     <section class="section pricing" id="pricing">
       <div class="container">
@@ -772,71 +824,121 @@
             <h2>투명한 제안가, 숨은 비용 없음</h2>
           </div>
           <p class="sh-side">
-            초기 세팅은 1회, 이후 월정액으로 운영합니다. 아래 금액은 <strong>제안가이며 병원 규모·지점·시술 수에 따라 협의 가능</strong>합니다. (부가세 별도)
+            단독으로 시작하거나, GEO와 평판 감지를 세트로 묶어 할인받을 수 있습니다. 아래 금액은 <strong>제안가이며 병원 규모·지점·시술 수에 따라 협의 가능</strong>합니다. (부가세 별도)
           </p>
+        </div>
+
+        <div class="price-group-head">
+          <h3>단독 상품</h3>
+          <span class="mono">3종 · 월정액 · 부가세 별도</span>
         </div>
 
         <ol class="price-ledger">
           <li class="price-row">
             <div class="pr-name">
-              <div class="pr-title">무료 1장 진단 <span class="pr-tag mono">FREE</span></div>
-              <p class="pr-desc">병원 홈페이지 URL 하나로 현재 준비 상태를 확인합니다.</p>
+              <div class="pr-title">평판 감지 <span class="pr-tag mono">단독</span></div>
+              <p class="pr-desc">검색에 공개된 병원 언급을 주기적으로 점검해, 사실과 다른 내용과 오해를 먼저 알려드립니다.</p>
             </div>
             <ul class="pr-feats">
-              <li>1페이지 기술 진단 리포트</li>
-              <li>robots.txt · llms.txt · JSON-LD 체크</li>
-              <li>30일 개선 우선순위 요약</li>
-              <li class="off">실제 적용·콘텐츠 제작은 제외</li>
+              <li>키워드 15개 · 주 1회 공개 채널 점검</li>
+              <li>긴급 알림 및 주간 요약</li>
+              <li>대응 가이드 초안 (사실 확인 · FAQ 보강)</li>
+              <li>공개 검색 기준 · 비공개 카페 미수집</li>
             </ul>
             <div class="pr-buy">
-              <div class="pr-amount"><span class="num">0</span><span class="unit">원</span></div>
-              <span class="pr-sub mono">조건 없음 · 1회 제공</span>
-              <a class="btn btn-ghost btn-sm" href="#contact">무료 진단 신청</a>
+              <div class="pr-amount"><span class="num">59</span><span class="unit">만 원~/월</span></div>
+              <span class="pr-sub mono">초기 세팅 비용 없음 · 부가세 별도</span>
+              <a class="btn btn-ghost btn-sm" href="#contact">평판 감지 상담</a>
             </div>
           </li>
 
           <li class="price-row">
             <div class="pr-name">
-              <div class="pr-title">초기 세팅 <span class="pr-tag mono">ONE-TIME</span></div>
-              <p class="pr-desc">AI가 읽기 좋은 기술·구조 기반을 한 번에 세팅합니다.</p>
+              <div class="pr-title">GEO 라이트 <span class="pr-tag mono">MONTHLY</span></div>
+              <p class="pr-desc">콘텐츠·기술 모니터링·AI 인용률 리포트를 기본 범위로 매달 운영합니다.</p>
             </div>
             <ul class="pr-feats">
-              <li>MedicalClinic/Dentist · Physician · FAQPage JSON-LD</li>
-              <li>llms.txt · robots.txt AI 크롤러 정책</li>
-              <li>title · meta · canonical · OG · sitemap 정리</li>
-              <li>질문형 FAQ 구조 설계 및 기준선(baseline) 측정</li>
-              <li>홈페이지 담당자 적용 가이드 · 코드 스니펫</li>
+              <li>주간 콘텐츠 월 4건 · 질의 20개 추적 · 월간 기본 리포트</li>
+              <li>JSON-LD · llms.txt 유지보수 · 의료법 관점 월간 점검</li>
+              <li>외부 출처·프로필 정합성 기본 점검표</li>
+              <li>모든 콘텐츠 원장님 승인 후 병원 계정 게시</li>
             </ul>
             <div class="pr-buy">
-              <div class="pr-amount"><span class="num">150</span><span class="unit">만 원</span></div>
-              <span class="pr-sub mono">1회 · 세팅 완료 후 잔금</span>
-              <a class="btn btn-ghost btn-sm" href="#contact">무료 진단 후 견적 받기</a>
+              <div class="pr-amount"><span class="num">99</span><span class="unit">만 원~/월</span></div>
+              <span class="pr-sub mono">초기 세팅 150만 원 별도 · 부가세 별도</span>
+              <a class="btn btn-ghost btn-sm" href="#contact">GEO 라이트 상담</a>
+            </div>
+          </li>
+
+          <li class="price-row">
+            <div class="pr-name">
+              <div class="pr-title">GEO 프로 <span class="pr-tag mono">MONTHLY</span></div>
+              <p class="pr-desc">콘텐츠·외부 출처 점검·심층 리포트까지 넓게 운영합니다.</p>
+            </div>
+            <ul class="pr-feats">
+              <li>주간 콘텐츠 월 8건 + FAQ 2건 · 질의 40개 추적</li>
+              <li>외부 출처 점검 · 격주 비대면 미팅 · 24시간 내 응답</li>
+              <li>심층 월간 리포트 (인용 출처 유형 · 추세 분석)</li>
+              <li>모든 콘텐츠 원장님 승인 후 병원 계정 게시</li>
+            </ul>
+            <div class="pr-buy">
+              <div class="pr-amount"><span class="num">180</span><span class="unit">만 원~/월</span></div>
+              <span class="pr-sub mono">초기 세팅 150만 원 별도 · 부가세 별도</span>
+              <a class="btn btn-ghost btn-sm" href="#contact">GEO 프로 상담</a>
+            </div>
+          </li>
+        </ol>
+
+        <div class="price-group-head">
+          <h3>세트 상품</h3>
+          <span class="mono">GEO + 평판 감지 기본 묶음 · 부가세 별도</span>
+        </div>
+
+        <ol class="price-ledger price-ledger-2">
+          <li class="price-row">
+            <div class="pr-name">
+              <span class="pr-discount">12% 할인</span>
+              <div class="pr-title">라이트 세트 <span class="pr-tag mono">BUNDLE</span></div>
+              <p class="pr-desc">GEO 라이트와 평판 감지 기본을 함께 운영합니다.</p>
+            </div>
+            <ul class="pr-feats">
+              <li><b>GEO 라이트</b> 주간 콘텐츠 월 4건 · 질의 20개 추적 · 월간 기본 리포트</li>
+              <li><b>평판 감지 기본</b> 키워드 15개 · 주 1회 공개 채널 점검 · 긴급 알림 및 주간 요약 · 대응 가이드 초안</li>
+              <li>JSON-LD · llms.txt 유지보수 · 의료법 관점 월간 점검</li>
+              <li>모든 콘텐츠 원장님 승인 후 병원 계정 게시</li>
+            </ul>
+            <div class="pr-buy">
+              <div class="pr-compare"><s class="pr-was">정가 월 158만 원</s></div>
+              <div class="pr-amount"><span class="num">139</span><span class="unit">만 원~/월</span></div>
+              <span class="pr-sub mono">초기 세팅 150만 원 별도 · 부가세 별도</span>
+              <a class="btn btn-ghost btn-sm" href="#contact">라이트 세트 상담</a>
             </div>
           </li>
 
           <li class="price-row featured">
             <div class="pr-name">
-              <span class="pr-flag mono">프로 플랜</span>
-              <div class="pr-title">월정액 운영 <span class="pr-tag mono">MONTHLY</span></div>
-              <p class="pr-desc">라이트 99만 원 / 프로 180만 원. 콘텐츠·외부 출처·인용률 리포트를 매달 운영합니다.</p>
+              <span class="pr-discount">8% 할인</span>
+              <div class="pr-title">프로 세트 <span class="pr-tag mono">BUNDLE</span></div>
+              <p class="pr-desc">GEO 프로와 평판 감지 기본을 함께 운영합니다.</p>
             </div>
             <ul class="pr-feats">
-              <li><b>라이트 (월 99만)</b> 주간 콘텐츠 월 4건 · 질의 20개 추적 · 월간 기본 리포트</li>
-              <li><b>프로 (월 180만)</b> 주간 콘텐츠 월 8건 + FAQ 2건 · 질의 40개 · 외부 출처 점검 · 격주 비대면 미팅</li>
+              <li><b>GEO 프로</b> 주간 콘텐츠 월 8건 + FAQ 2건 · 질의 40개 추적 · 외부 출처 점검 · 격주 비대면 미팅</li>
+              <li><b>평판 감지 기본</b> 키워드 15개 · 주 1회 공개 채널 점검 · 긴급 알림 및 주간 요약 · 대응 가이드 초안</li>
+              <li>심층 월간 리포트 (인용 출처 유형 · 추세 분석)</li>
               <li>모든 콘텐츠 원장님 승인 후 병원 계정 게시</li>
-              <li>JSON-LD · llms.txt 유지보수 · 의료법 관점 월간 점검</li>
             </ul>
             <div class="pr-buy">
-              <div class="pr-amount"><span class="num">99</span><span class="unit">만 원~/월</span></div>
-              <span class="pr-sub mono">라이트 99 · 프로 180 (부가세 별도)</span>
-              <a class="btn btn-primary btn-sm" href="#contact">프로 상담 신청</a>
+              <div class="pr-compare"><s class="pr-was">정가 월 239만 원</s></div>
+              <div class="pr-amount"><span class="num">219</span><span class="unit">만 원~/월</span></div>
+              <span class="pr-sub mono">초기 세팅 150만 원 별도 · 부가세 별도</span>
+              <a class="btn btn-primary btn-sm" href="#contact">프로 세트 상담 신청</a>
             </div>
           </li>
         </ol>
 
         <div class="price-table-wrap">
           <div class="price-table-head">
-            <h3>라이트 · 프로 포함 범위 비교</h3>
+            <h3>GEO 라이트 · GEO 프로 포함 범위 비교</h3>
             <span class="mono">모든 금액 제안가 · 부가세 별도 · 지점 추가 시 협의</span>
           </div>
           <div class="table-scroll">
@@ -844,8 +946,8 @@
               <thead>
                 <tr>
                   <th scope="col">항목</th>
-                  <th scope="col">라이트 <span class="mono">월 99만 원</span></th>
-                  <th scope="col">프로 <span class="mono">월 180만 원</span></th>
+                  <th scope="col">GEO 라이트 <span class="mono">월 99만 원</span></th>
+                  <th scope="col">GEO 프로 <span class="mono">월 180만 원</span></th>
                 </tr>
               </thead>
               <tbody>
@@ -885,6 +987,16 @@
                   <td>격주 비대면 · 24시간 내 응답</td>
                 </tr>
                 <tr>
+                  <th scope="row">평판 감지 (단독 · 세트 포함)</th>
+                  <td>단독 월 59만 원 · 세트 포함<br>키워드 15개 · 주 1회 · 긴급 알림 및 주간 요약 · 대응 가이드 초안</td>
+                  <td>단독 월 59만 원 · 세트 포함<br>키워드 15개 · 주 1회 · 긴급 알림 및 주간 요약 · 대응 가이드 초안</td>
+                </tr>
+                <tr>
+                  <th scope="row">평판 감지 확장 옵션</th>
+                  <td>월 +20만 원 · 키워드 25개 · 주 2회</td>
+                  <td>월 +20만 원 · 키워드 25개 · 주 2회 (프로 세트 확장 시 월 239만 원)</td>
+                </tr>
+                <tr>
                   <th scope="row">지점 추가</th>
                   <td>지점당 +40만 원/월 (협의)</td>
                   <td>지점당 +60만 원/월 (협의)</td>
@@ -894,8 +1006,12 @@
           </div>
         </div>
         <p class="price-footnote">
-          ※ 초기 세팅 150만 원은 병원당 1회 기준입니다. 초기 세팅 산출물(JSON-LD·llms.txt·robots.txt·메타데이터)은 병원 소유로 이관됩니다.
-          라이트·프로 요금은 제안가이며 병원 규모, 지점 수, 시술·진료과 수, 콘텐츠 양에 따라 협의할 수 있습니다. AI 검색 노출·환자 유입을 보장하지 않습니다.
+          ※ 초기 세팅 150만 원은 GEO 라이트·GEO 프로·세트 상품에 1회 적용됩니다(평판 감지 단독은 없음). 초기 세팅 산출물(JSON-LD·llms.txt·robots.txt·메타데이터)은 병원 소유로 이관됩니다.
+          평판 감지 확장 옵션(주 2회 · 키워드 25개)은 월 +20만 원이며, 프로 세트에 적용하면 월 239만 원입니다.
+          모든 금액은 제안가로 병원 규모, 지점 수, 시술·진료과 수, 콘텐츠 양에 따라 협의할 수 있습니다.
+        </p>
+        <p class="price-footnote">
+          ※ 평판 감지는 공개 검색 결과 기준으로 점검합니다. 가입·등업이 필요한 비공개 맘카페는 수집하지 않으며, 댓글 작업·삭제 대행·허위 후기는 진행하지 않습니다. 게시물 삭제와 AI 인용·노출·환자 유입을 보장하지 않습니다.
         </p>
       </div>
     </section>
@@ -1108,8 +1224,11 @@
                 <label for="interest">관심 서비스</label>
                 <select id="interest" name="interest">
                   <option value="무료 1장 진단만">무료 1장 진단만</option>
-                  <option value="라이트 (월 99만 원)">라이트 (월 99만 원)</option>
-                  <option value="프로 (월 180만 원)">프로 (월 180만 원)</option>
+                  <option value="평판 감지 단독 (월 59만 원)">평판 감지 단독 (월 59만 원)</option>
+                  <option value="GEO 라이트 (월 99만 원)">GEO 라이트 (월 99만 원)</option>
+                  <option value="GEO 프로 (월 180만 원)">GEO 프로 (월 180만 원)</option>
+                  <option value="라이트 세트 (월 139만 원 · 12% 할인)">라이트 세트 (월 139만 원 · 12% 할인)</option>
+                  <option value="프로 세트 (월 219만 원 · 8% 할인)">프로 세트 (월 219만 원 · 8% 할인)</option>
                   <option value="아직 미정">아직 미정</option>
                 </select>
                 <span class="error-msg">관심 서비스를 선택해 주세요.</span>
