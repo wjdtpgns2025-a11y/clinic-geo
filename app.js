@@ -370,6 +370,23 @@
     });
   }
 
+  // 요금표 플랜 버튼 → 관심 서비스 자동 선택 (#interest)
+  Array.prototype.slice.call(document.querySelectorAll("[data-plan]")).forEach(function (link) {
+    link.addEventListener("click", function () {
+      var plan = link.getAttribute("data-plan");
+      var interest = document.getElementById("interest");
+      if (interest && plan) {
+        interest.value = plan;
+        interest.dispatchEvent(new Event("change", { bubbles: true }));
+        var wrap = interest.closest(".field");
+        if (wrap) wrap.classList.remove("invalid");
+      }
+      // 이전에 만든 요약은 플랜이 바뀌었으니 접고, 2단계에 있었다면 1단계로 돌아가 선택값을 보여 준다 (입력값 유지)
+      if (resultBox && resultBox.classList.contains("show")) resultBox.classList.remove("show");
+      if (step2 && !step2.hidden) goStep(1, false);
+    });
+  });
+
   function buildSummary() {
     var now = new Date();
     var stamp =

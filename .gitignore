@@ -6,3 +6,6 @@ node_modules/
 # live verification screenshot
 live-hero.png
 live-pricing-*.png
+live-benchmark-*.png
+live-deliverables-*.png
+live-full-*.png
