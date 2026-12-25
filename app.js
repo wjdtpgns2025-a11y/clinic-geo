@@ -136,6 +136,14 @@
   /* ---------------------------------------------------------------- Specialty tabs */
   var tabs = Array.prototype.slice.call(document.querySelectorAll(".spec-tab"));
   var panels = Array.prototype.slice.call(document.querySelectorAll(".spec-panel"));
+  var specPill = document.querySelector(".spec-pill");
+  function positionSpecPill() {
+    if (!specPill) return;
+    var active = tabs.filter(function (t) { return t.getAttribute("aria-selected") === "true"; })[0];
+    if (!active) return;
+    specPill.style.width = active.offsetWidth + "px";
+    specPill.style.transform = "translateX(" + active.offsetLeft + "px)";
+  }
   function selectTab(tab, focus) {
     var key = tab.getAttribute("data-key");
     tabs.forEach(function (t) {
@@ -147,7 +155,17 @@
       if (p.getAttribute("data-panel") === key) p.removeAttribute("hidden");
       else p.setAttribute("hidden", "");
     });
+    positionSpecPill();
     if (focus) tab.focus();
+  }
+  // 첫 위치는 애니메이션 없이 잡고, 그 뒤 탭 전환부터 180ms 알약 슬라이드를 적용한다
+  if (specPill) {
+    positionSpecPill();
+    window.requestAnimationFrame(function () {
+      window.requestAnimationFrame(function () { specPill.classList.add("is-animating"); });
+    });
+    window.addEventListener("resize", positionSpecPill);
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(positionSpecPill);
   }
   tabs.forEach(function (tab, idx) {
     tab.addEventListener("click", function () {
@@ -162,6 +180,61 @@
       if (next) {
         event.preventDefault();
         selectTab(next, true);
+      }
+    });
+  });
+
+  /* ---------------------------------------------------------------- Checklist tile map */
+  var ckTiles = Array.prototype.slice.call(document.querySelectorAll(".ck-tile"));
+  var ckProgress = document.getElementById("ck-map-progress");
+  function setCkCurrent(no) {
+    var key = String(no);
+    ckTiles.forEach(function (t) {
+      var on = t.getAttribute("data-ck") === key;
+      t.classList.toggle("is-current", on);
+      if (on) t.setAttribute("aria-current", "true");
+      else t.removeAttribute("aria-current");
+    });
+    var rows = document.querySelectorAll(".ck-rows > li");
+    Array.prototype.forEach.call(rows, function (li) {
+      li.classList.toggle("is-current", li.id === "ck-item-" + key);
+    });
+    if (ckProgress) ckProgress.textContent = ("0" + no).slice(-2) + " / 15";
+  }
+  ckTiles.forEach(function (tile) {
+    tile.addEventListener("click", function () {
+      var no = Number(tile.getAttribute("data-ck"));
+      var row = document.getElementById("ck-item-" + no);
+      if (!row) return;
+      var group = row.closest(".ck-group");
+      if (group) {
+        Array.prototype.forEach.call(document.querySelectorAll(".ck-group"), function (g) {
+          if (g !== group) g.removeAttribute("open");
+        });
+        group.setAttribute("open", "");
+      }
+      setCkCurrent(no);
+      window.requestAnimationFrame(function () {
+        row.scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth", block: "center" });
+      });
+    });
+  });
+
+  /* ---------------------------------------------------------------- 4 AI platform cards */
+  var ai4Cards = Array.prototype.slice.call(document.querySelectorAll(".ai4-card"));
+  function setAi4Active(card) {
+    ai4Cards.forEach(function (c) {
+      c.classList.toggle("is-active", c === card);
+    });
+  }
+  ai4Cards.forEach(function (card) {
+    card.addEventListener("click", function () {
+      setAi4Active(card);
+    });
+    card.addEventListener("keydown", function (event) {
+      if (event.key === "Enter" || event.key === " ") {
+        event.preventDefault();
+        setAi4Active(card);
       }
     });
   });
@@ -502,8 +575,10 @@
         copyFeedback.textContent = "요약이 클립보드에 복사되었습니다. 이메일 본문에 붙여넣어 " + contactEmail + "로 보내주세요.";
         var original = copyBtn.textContent;
         copyBtn.textContent = "복사 완료 ✓";
+        copyBtn.classList.add("is-copied");
         window.setTimeout(function () {
           copyBtn.textContent = original;
+          copyBtn.classList.remove("is-copied");
         }, 1800);
       };
       if (navigator.clipboard && navigator.clipboard.writeText) {

@@ -323,6 +323,44 @@
           </article>
         </div>
 
+        <!-- 같은 질의, 4개 AI 플랫폼 (가상 예시) -->
+        <div class="ai4" id="ai4">
+          <div class="ai4-head">
+            <div>
+              <span class="ai4-kicker mono">SAME QUESTION · 4 PLATFORMS</span>
+              <h3>같은 질의, 4개 AI 플랫폼</h3>
+            </div>
+            <span class="sample-tag ba-sample">가상 예시 · 특정 AI 답변이나 노출을 보장하지 않음</span>
+          </div>
+          <p class="ai4-query"><span class="ai-q-mark mono">Q</span> “강남 피부과, 여드름 흉터 상담 잘하는 곳 추천해줘” <span class="ai4-const mono">동일 질의 · 동일 조건</span></p>
+          <div class="ai4-grid">
+            <article class="ai4-card" tabindex="0" data-ai4="chatgpt" aria-label="ChatGPT 가상 응답 예시">
+              <header class="ai4-card-head"><span class="ai4-name">ChatGPT</span><span class="ai4-cap mono">ANSWER SAMPLE 01</span></header>
+              <p class="ai4-a">“강남 지역 피부과를 찾고 계시네요. 공개된 진료 정보와 상담 안내가 정리된 곳으로 <b>A의원</b>, <b>B의원</b> 등이 언급됩니다.”</p>
+              <p class="ai4-verdict"><span class="x-mark" aria-hidden="true">✕</span> 인용 출처 3곳에 <b>OO피부과의원</b> 없음</p>
+            </article>
+            <article class="ai4-card" tabindex="0" data-ai4="perplexity" aria-label="Perplexity 가상 응답 예시">
+              <header class="ai4-card-head"><span class="ai4-name">Perplexity</span><span class="ai4-cap mono">ANSWER SAMPLE 02</span></header>
+              <p class="ai4-a">“공개 디렉토리와 블로그 후기를 참고해 <b>A의원</b>, <b>B의원</b>을 정리했습니다. 출처: 디렉토리 2곳 · 블로그 2곳”</p>
+              <p class="ai4-verdict"><span class="x-mark" aria-hidden="true">✕</span> 인용 출처 3곳에 <b>OO피부과의원</b> 없음</p>
+            </article>
+            <article class="ai4-card" tabindex="0" data-ai4="google-aio" aria-label="Google AI Overview 가상 응답 예시">
+              <header class="ai4-card-head"><span class="ai4-name">Google AI Overview</span><span class="ai4-cap mono">ANSWER SAMPLE 03</span></header>
+              <p class="ai4-a">“상담 가능한 피부과로 <b>A의원</b>, <b>B의원</b>이 표시됩니다. 여드름 흉터 상담은 진료 과목과 의료진 정보를 확인해 보세요.”</p>
+              <p class="ai4-verdict"><span class="x-mark" aria-hidden="true">✕</span> 인용 출처 3곳에 <b>OO피부과의원</b> 없음</p>
+            </article>
+            <article class="ai4-card" tabindex="0" data-ai4="naver-ai" aria-label="네이버 AI 검색 가상 응답 예시">
+              <header class="ai4-card-head"><span class="ai4-name">네이버 AI 검색</span><span class="ai4-cap mono">ANSWER SAMPLE 04</span></header>
+              <p class="ai4-a">“강남 피부과 상담 정보를 정리했습니다. 블로그·카페 언급이 많은 <b>A의원</b>, <b>B의원</b>이 함께 소개됩니다.”</p>
+              <p class="ai4-verdict"><span class="x-mark" aria-hidden="true">✕</span> 인용 출처 3곳에 <b>OO피부과의원</b> 없음</p>
+            </article>
+          </div>
+          <p class="ai4-note">
+            ※ 실제 플랫폼 화면이 아닌 <b>가상 예시</b>입니다. 같은 질의 세트를 4개 플랫폼에 반복 측정해 브랜드 언급·인용 출처의 변화를 리포트합니다.
+            특정 AI 답변이나 노출을 보장하지 않습니다.
+          </p>
+        </div>
+
         <div class="problem-ledger">
           <article class="pl-row">
             <span class="pl-no mono">01</span>
@@ -579,6 +617,7 @@
 
         <div class="spec-tabs">
           <div class="spec-tablist" role="tablist" aria-label="진료과목 선택">
+            <span class="spec-pill" aria-hidden="true"></span>
             <button class="spec-tab" type="button" role="tab" id="spec-tab-plastic" aria-selected="true" aria-controls="spec-panel-plastic" data-key="plastic" data-spec="성형외과">
               <span class="mono">01</span>성형외과
             </button>
@@ -701,6 +740,34 @@
     <!-- ============================================================ Checklist -->
     <section class="section checklist" id="checklist">
       <div class="container checklist-grid">
+        <!-- 15항목 타일 지도 + 번호 인덱스 -->
+        <div class="ck-map" id="ck-map">
+          <div class="ck-map-head">
+            <div>
+              <span class="ck-map-kicker mono">CHECKLIST MAP · 15항목 · 100점</span>
+              <strong class="ck-map-title">번호를 누르면 해당 항목이 열립니다</strong>
+            </div>
+            <span class="ck-map-progress mono" id="ck-map-progress" aria-live="polite">15항목</span>
+          </div>
+          <ol class="ck-tiles" id="ck-tiles" aria-label="15개 진단 항목 번호 지도">
+            <li><button class="ck-tile" type="button" data-ck="1" data-ck-group="a" aria-controls="ck-item-1"><span class="ck-tile-top"><span class="ck-tile-no mono">01</span><span class="ck-tile-g mono">A</span></span><span class="ck-tile-name">HTTPS 접속</span><span class="ck-tile-pts mono">3점</span></button></li>
+            <li><button class="ck-tile" type="button" data-ck="2" data-ck-group="a" aria-controls="ck-item-2"><span class="ck-tile-top"><span class="ck-tile-no mono">02</span><span class="ck-tile-g mono">A</span></span><span class="ck-tile-name">타이틀(title)</span><span class="ck-tile-pts mono">6점</span></button></li>
+            <li><button class="ck-tile" type="button" data-ck="3" data-ck-group="a" aria-controls="ck-item-3"><span class="ck-tile-top"><span class="ck-tile-no mono">03</span><span class="ck-tile-g mono">A</span></span><span class="ck-tile-name">메타 설명</span><span class="ck-tile-pts mono">5점</span></button></li>
+            <li><button class="ck-tile" type="button" data-ck="4" data-ck-group="a" aria-controls="ck-item-4"><span class="ck-tile-top"><span class="ck-tile-no mono">04</span><span class="ck-tile-g mono">A</span></span><span class="ck-tile-name">canonical</span><span class="ck-tile-pts mono">3점</span></button></li>
+            <li><button class="ck-tile" type="button" data-ck="5" data-ck-group="a" aria-controls="ck-item-5"><span class="ck-tile-top"><span class="ck-tile-no mono">05</span><span class="ck-tile-g mono">A</span></span><span class="ck-tile-name">모바일 viewport · lang</span><span class="ck-tile-pts mono">5점</span></button></li>
+            <li><button class="ck-tile" type="button" data-ck="6" data-ck-group="a" aria-controls="ck-item-6"><span class="ck-tile-top"><span class="ck-tile-no mono">06</span><span class="ck-tile-g mono">A</span></span><span class="ck-tile-name">Open Graph</span><span class="ck-tile-pts mono">4점</span></button></li>
+            <li><button class="ck-tile" type="button" data-ck="7" data-ck-group="a" aria-controls="ck-item-7"><span class="ck-tile-top"><span class="ck-tile-no mono">07</span><span class="ck-tile-g mono">A</span></span><span class="ck-tile-name">색인 허용</span><span class="ck-tile-pts mono">4점</span></button></li>
+            <li><button class="ck-tile" type="button" data-ck="8" data-ck-group="b" aria-controls="ck-item-8"><span class="ck-tile-top"><span class="ck-tile-no mono">08</span><span class="ck-tile-g mono">B</span></span><span class="ck-tile-name">robots.txt AI 크롤러</span><span class="ck-tile-pts mono">10점</span></button></li>
+            <li><button class="ck-tile" type="button" data-ck="9" data-ck-group="b" aria-controls="ck-item-9"><span class="ck-tile-top"><span class="ck-tile-no mono">09</span><span class="ck-tile-g mono">B</span></span><span class="ck-tile-name">llms.txt</span><span class="ck-tile-pts mono">9점</span></button></li>
+            <li><button class="ck-tile" type="button" data-ck="10" data-ck-group="b" aria-controls="ck-item-10"><span class="ck-tile-top"><span class="ck-tile-no mono">10</span><span class="ck-tile-g mono">B</span></span><span class="ck-tile-name">llms-full.txt</span><span class="ck-tile-pts mono">2점</span></button></li>
+            <li><button class="ck-tile" type="button" data-ck="11" data-ck-group="b" aria-controls="ck-item-11"><span class="ck-tile-top"><span class="ck-tile-no mono">11</span><span class="ck-tile-g mono">B</span></span><span class="ck-tile-name">sitemap.xml</span><span class="ck-tile-pts mono">4점</span></button></li>
+            <li><button class="ck-tile" type="button" data-ck="12" data-ck-group="c" aria-controls="ck-item-12"><span class="ck-tile-top"><span class="ck-tile-no mono">12</span><span class="ck-tile-g mono">C</span></span><span class="ck-tile-name">MedicalClinic · Physician</span><span class="ck-tile-pts mono">13점</span></button></li>
+            <li><button class="ck-tile" type="button" data-ck="13" data-ck-group="c" aria-controls="ck-item-13"><span class="ck-tile-top"><span class="ck-tile-no mono">13</span><span class="ck-tile-g mono">C</span></span><span class="ck-tile-name">FAQPage JSON-LD</span><span class="ck-tile-pts mono">6점</span></button></li>
+            <li><button class="ck-tile" type="button" data-ck="14" data-ck-group="c" aria-controls="ck-item-14"><span class="ck-tile-top"><span class="ck-tile-no mono">14</span><span class="ck-tile-g mono">C</span></span><span class="ck-tile-name">LocalBusiness · Org</span><span class="ck-tile-pts mono">6점</span></button></li>
+            <li><button class="ck-tile" type="button" data-ck="15" data-ck-group="d" aria-controls="ck-item-15"><span class="ck-tile-top"><span class="ck-tile-no mono">15</span><span class="ck-tile-g mono">D</span></span><span class="ck-tile-name">콘텐츠 구조 · 답변 준비</span><span class="ck-tile-pts mono">20점</span></button></li>
+          </ol>
+        </div>
+
         <aside class="ck-rail">
           <h2>무료 1장 진단은<br>15개 항목을 봅니다</h2>
           <p>
@@ -726,13 +793,13 @@
               <span class="cg-toggle" aria-hidden="true"></span>
             </summary>
             <ul class="ck-rows">
-              <li><span class="ck-row-label"><b>HTTPS 접속</b><small>https:// 리다이렉트 포함 최종 URL 확인</small></span><span class="ck-pts mono">3점</span></li>
-              <li><span class="ck-row-label"><b>타이틀(title)</b><small>10~65자 · 병원명·지역·진료 분야 포함 여부</small></span><span class="ck-pts mono">6점</span></li>
-              <li><span class="ck-row-label"><b>메타 설명(description)</b><small>50~160자 · 페이지 요약 정보</small></span><span class="ck-pts mono">5점</span></li>
-              <li><span class="ck-row-label"><b>canonical</b><small>대표 URL 선언 여부</small></span><span class="ck-pts mono">3점</span></li>
-              <li><span class="ck-row-label"><b>모바일 viewport · html lang</b><small>width=device-width · lang="ko"</small></span><span class="ck-pts mono">5점</span></li>
-              <li><span class="ck-row-label"><b>Open Graph</b><small>og:title · og:image</small></span><span class="ck-pts mono">4점</span></li>
-              <li><span class="ck-row-label"><b>색인 허용 (noindex 아님)</b><small>meta robots · X-Robots-Tag</small></span><span class="ck-pts mono">4점</span></li>
+              <li id="ck-item-1"><span class="ck-row-no mono">01</span><span class="ck-row-label"><b>HTTPS 접속</b><small>https:// 리다이렉트 포함 최종 URL 확인</small></span><span class="ck-pts mono">3점</span></li>
+              <li id="ck-item-2"><span class="ck-row-no mono">02</span><span class="ck-row-label"><b>타이틀(title)</b><small>10~65자 · 병원명·지역·진료 분야 포함 여부</small></span><span class="ck-pts mono">6점</span></li>
+              <li id="ck-item-3"><span class="ck-row-no mono">03</span><span class="ck-row-label"><b>메타 설명(description)</b><small>50~160자 · 페이지 요약 정보</small></span><span class="ck-pts mono">5점</span></li>
+              <li id="ck-item-4"><span class="ck-row-no mono">04</span><span class="ck-row-label"><b>canonical</b><small>대표 URL 선언 여부</small></span><span class="ck-pts mono">3점</span></li>
+              <li id="ck-item-5"><span class="ck-row-no mono">05</span><span class="ck-row-label"><b>모바일 viewport · html lang</b><small>width=device-width · lang="ko"</small></span><span class="ck-pts mono">5점</span></li>
+              <li id="ck-item-6"><span class="ck-row-no mono">06</span><span class="ck-row-label"><b>Open Graph</b><small>og:title · og:image</small></span><span class="ck-pts mono">4점</span></li>
+              <li id="ck-item-7"><span class="ck-row-no mono">07</span><span class="ck-row-label"><b>색인 허용 (noindex 아님)</b><small>meta robots · X-Robots-Tag</small></span><span class="ck-pts mono">4점</span></li>
             </ul>
           </details>
 
@@ -744,10 +811,10 @@
               <span class="cg-toggle" aria-hidden="true"></span>
             </summary>
             <ul class="ck-rows">
-              <li><span class="ck-row-label"><b>robots.txt AI 크롤러 정책</b><small>GPTBot · OAI-SearchBot · PerplexityBot · ClaudeBot · Google-Extended 5종 허용/차단</small></span><span class="ck-pts mono">10점</span></li>
-              <li><span class="ck-row-label"><b>llms.txt</b><small>병원명·주소·진료과·의료진·FAQ 요약 (Markdown)</small></span><span class="ck-pts mono">9점</span></li>
-              <li><span class="ck-row-label"><b>llms-full.txt <em>(선택)</em></b><small>상세 안내·FAQ 전체 본문</small></span><span class="ck-pts mono">2점</span></li>
-              <li><span class="ck-row-label"><b>sitemap.xml</b><small>XML 사이트맵 생성 · robots.txt에 Sitemap 선언</small></span><span class="ck-pts mono">4점</span></li>
+              <li id="ck-item-8"><span class="ck-row-no mono">08</span><span class="ck-row-label"><b>robots.txt AI 크롤러 정책</b><small>GPTBot · OAI-SearchBot · PerplexityBot · ClaudeBot · Google-Extended 5종 허용/차단</small></span><span class="ck-pts mono">10점</span></li>
+              <li id="ck-item-9"><span class="ck-row-no mono">09</span><span class="ck-row-label"><b>llms.txt</b><small>병원명·주소·진료과·의료진·FAQ 요약 (Markdown)</small></span><span class="ck-pts mono">9점</span></li>
+              <li id="ck-item-10"><span class="ck-row-no mono">10</span><span class="ck-row-label"><b>llms-full.txt <em>(선택)</em></b><small>상세 안내·FAQ 전체 본문</small></span><span class="ck-pts mono">2점</span></li>
+              <li id="ck-item-11"><span class="ck-row-no mono">11</span><span class="ck-row-label"><b>sitemap.xml</b><small>XML 사이트맵 생성 · robots.txt에 Sitemap 선언</small></span><span class="ck-pts mono">4점</span></li>
             </ul>
           </details>
 
@@ -759,9 +826,9 @@
               <span class="cg-toggle" aria-hidden="true"></span>
             </summary>
             <ul class="ck-rows">
-              <li><span class="ck-row-label"><b>MedicalClinic / Dentist · Physician</b><small>병원 8점 + 의료진 5점 — name·address·telephone·medicalSpecialty</small></span><span class="ck-pts mono">13점</span></li>
-              <li><span class="ck-row-label"><b>FAQPage JSON-LD</b><small>원장 검수 FAQ 6~12문항</small></span><span class="ck-pts mono">6점</span></li>
-              <li><span class="ck-row-label"><b>LocalBusiness · Organization/WebSite</b><small>주소·전화·영업시간·좌표 + @id·url·name</small></span><span class="ck-pts mono">6점</span></li>
+              <li id="ck-item-12"><span class="ck-row-no mono">12</span><span class="ck-row-label"><b>MedicalClinic / Dentist · Physician</b><small>병원 8점 + 의료진 5점 — name·address·telephone·medicalSpecialty</small></span><span class="ck-pts mono">13점</span></li>
+              <li id="ck-item-13"><span class="ck-row-no mono">13</span><span class="ck-row-label"><b>FAQPage JSON-LD</b><small>원장 검수 FAQ 6~12문항</small></span><span class="ck-pts mono">6점</span></li>
+              <li id="ck-item-14"><span class="ck-row-no mono">14</span><span class="ck-row-label"><b>LocalBusiness · Organization/WebSite</b><small>주소·전화·영업시간·좌표 + @id·url·name</small></span><span class="ck-pts mono">6점</span></li>
             </ul>
           </details>
 
@@ -773,7 +840,7 @@
               <span class="cg-toggle" aria-hidden="true"></span>
             </summary>
             <ul class="ck-rows">
-              <li>
+              <li id="ck-item-15"><span class="ck-row-no mono">15</span>
                 <span class="ck-row-label">
                   <b>콘텐츠 구조 · 답변 준비</b>
                   <small>아래 6개 신호를 합산해 20점</small>
@@ -806,6 +873,7 @@
 
         <ol class="process-grid">
           <li class="pg-step">
+            <div class="pg-seg" role="img" aria-label="4단계 중 1단계"><i class="on"></i><i></i><i></i><i></i></div>
             <div class="pg-top"><span class="pg-no mono">01</span><span class="pg-when mono">D+0 · 무료</span></div>
             <h3>무료 1장 진단</h3>
             <p>
@@ -815,6 +883,7 @@
             <div class="pg-out"><span class="mono">산출물</span><b>1페이지 진단 리포트</b></div>
           </li>
           <li class="pg-step">
+            <div class="pg-seg" role="img" aria-label="4단계 중 2단계"><i class="on"></i><i class="on"></i><i></i><i></i></div>
             <div class="pg-top"><span class="pg-no mono">02</span><span class="pg-when mono">1주 차</span></div>
             <h3>기술 세팅</h3>
             <p>
@@ -824,6 +893,7 @@
             <div class="pg-out"><span class="mono">산출물</span><b>기술 세팅 체크리스트 · 코드 스니펫</b></div>
           </li>
           <li class="pg-step">
+            <div class="pg-seg" role="img" aria-label="4단계 중 3단계"><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
             <div class="pg-top"><span class="pg-no mono">03</span><span class="pg-when mono">매주</span></div>
             <h3>주간 정보성 콘텐츠 · 외부 출처</h3>
             <p>
@@ -833,6 +903,7 @@
             <div class="pg-out"><span class="mono">산출물</span><b>주간 콘텐츠 초안 · 정합성 점검표</b></div>
           </li>
           <li class="pg-step">
+            <div class="pg-seg" role="img" aria-label="4단계 중 4단계"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div>
             <div class="pg-top"><span class="pg-no mono">04</span><span class="pg-when mono">매월</span></div>
             <h3>월간 인용률 리포트</h3>
             <p>
