@@ -1,4 +1,4 @@
-# 클리닉GEO — 병의원 AI 검색(GEO/AEO) 노출 관리 랜딩
+# 클리닉마루 — 병의원 AI 검색(GEO/AEO) 노출 관리 랜딩
 
 성형외과·피부과·치과 병의원을 대상으로 AI 검색(ChatGPT·Perplexity·Google AI Overview·네이버 AI 검색)에서
 정확한 진료 정보가 근거로 인용되도록 구조화 데이터·`llms.txt`·FAQ·메타데이터를 정리하고

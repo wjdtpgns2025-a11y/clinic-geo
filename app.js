@@ -1,4 +1,4 @@
-/* 클리닉GEO 랜딩 인터랙션 — 외부 라이브러리 없음 */
+/* 클리닉마루 랜딩 인터랙션 — 외부 라이브러리 없음 */
 (function () {
   "use strict";
 
@@ -470,7 +470,7 @@
       String(now.getMinutes()).padStart(2, "0");
     var message = document.getElementById("message").value.trim();
     var lines = [
-      "[클리닉GEO 무료 진단 요청]",
+      "[클리닉마루 무료 진단 요청]",
       "요청 일시: " + stamp,
       "",
       "· 병원명: " + document.getElementById("clinic-name").value.trim(),
@@ -518,7 +518,7 @@
     var summary = buildSummary();
     resultText.textContent = summary;
 
-    var mailSubject = "[클리닉GEO 무료 진단 요청] " + document.getElementById("clinic-name").value.trim();
+    var mailSubject = "[클리닉마루 무료 진단 요청] " + document.getElementById("clinic-name").value.trim();
     mailtoLink.href =
       "mailto:" + contactEmail +
       "?subject=" + encodeURIComponent(mailSubject) +
